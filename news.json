@@ -1,5 +1,23 @@
 [
   {
+    "id": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "source": "TechCrunch AI",
+    "date": "2026-11-28",
+    "timestamp": "2026-11-28T17:46:47+00:00",
+    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+  },
+  {
+    "id": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+    "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "source": "TechCrunch AI",
+    "date": "2026-11-28",
+    "timestamp": "2026-11-28T14:00:00+00:00",
+    "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+  },
+  {
     "id": "https://huggingface.co/blog/video-trainium3",
     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
     "link": "https://huggingface.co/blog/video-trainium3",
@@ -223,24 +241,6 @@
     "date": "2026-11-24",
     "timestamp": "2026-11-24T18:30:42+00:00",
     "summary": "Anthropic’s post-IPO slump could put pressure on AI startup valuations."
-  },
-  {
-    "id": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
-    "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
-    "link": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-24",
-    "timestamp": "2026-11-24T18:02:59+00:00",
-    "summary": "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hacking tools rely on exploiting simple security flaws."
-  },
-  {
-    "id": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-    "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-    "link": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-24",
-    "timestamp": "2026-11-24T17:00:00+00:00",
-    "summary": "The new integration gets rid of the need for users to toggle between Instagram and the Muse app when they want to interact with the AI agent."
   },
   {
     "id": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
