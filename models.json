@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T17:38:22.390293+00:00",
+  "last_updated": "2026-11-29T23:56:10.429162+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -52,43 +52,43 @@
       "trend": "up"
     },
     {
-      "name": "GigaChat4-708B-A41B",
-      "company": "ai-sage",
-      "type": "Open Source",
-      "score": 83.5,
-      "trend": "flat"
-    },
-    {
       "name": "Inkling-2-Mini-abliterated-GGUF",
       "company": "orcarouter",
       "type": "Open Source",
-      "score": 83.0,
+      "score": 83.5,
       "trend": "flat"
     },
     {
       "name": "Raon-1-mini",
       "company": "KRAFTON",
       "type": "Open Source",
-      "score": 82.5,
+      "score": 83.0,
       "trend": "flat"
     },
     {
       "name": "Kolibri-1.1",
       "company": "Aleph-Alpha",
       "type": "Open Source",
-      "score": 82.0,
-      "trend": "flat"
-    },
-    {
-      "name": "LingSante-3.1-flash",
-      "company": "inclusionAI",
-      "type": "Open Source",
-      "score": 81.5,
+      "score": 82.5,
       "trend": "flat"
     },
     {
       "name": "Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
       "company": "AtomicChat",
+      "type": "Open Source",
+      "score": 82.0,
+      "trend": "flat"
+    },
+    {
+      "name": "GigaChat4-708B-A41B",
+      "company": "ai-sage",
+      "type": "Open Source",
+      "score": 81.5,
+      "trend": "flat"
+    },
+    {
+      "name": "LingSante-3.1-flash",
+      "company": "inclusionAI",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"
