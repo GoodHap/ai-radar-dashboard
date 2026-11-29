@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T08:34:39.844603+00:00",
+  "last_updated": "2026-11-29T17:38:22.390293+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -52,15 +52,15 @@
       "trend": "up"
     },
     {
-      "name": "Inkling-2-Mini-abliterated-GGUF",
-      "company": "orcarouter",
+      "name": "GigaChat4-708B-A41B",
+      "company": "ai-sage",
       "type": "Open Source",
       "score": 83.5,
       "trend": "flat"
     },
     {
-      "name": "GigaChat4-708B-A41B",
-      "company": "ai-sage",
+      "name": "Inkling-2-Mini-abliterated-GGUF",
+      "company": "orcarouter",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
@@ -73,15 +73,15 @@
       "trend": "flat"
     },
     {
-      "name": "LingSante-3.1-flash",
-      "company": "inclusionAI",
+      "name": "Kolibri-1.1",
+      "company": "Aleph-Alpha",
       "type": "Open Source",
       "score": 82.0,
       "trend": "flat"
     },
     {
-      "name": "Kolibri-1.1",
-      "company": "Aleph-Alpha",
+      "name": "LingSante-3.1-flash",
+      "company": "inclusionAI",
       "type": "Open Source",
       "score": 81.5,
       "trend": "flat"

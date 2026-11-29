@@ -1,12 +1,4 @@
 {
   "global_market_size": "$412B",
-  "funding_events": [
-    {
-      "date": "2026-11-24",
-      "company": "Maple",
-      "amount": "$5.3M",
-      "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-      "link": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/"
-    }
-  ]
+  "funding_events": []
 }

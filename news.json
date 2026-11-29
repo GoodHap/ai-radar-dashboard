@@ -1,5 +1,14 @@
 [
   {
+    "id": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+    "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+    "source": "TechCrunch AI",
+    "date": "2026-11-29",
+    "timestamp": "2026-11-29T15:36:00+00:00",
+    "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round."
+  },
+  {
     "id": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
     "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
@@ -232,15 +241,6 @@
     "date": "2026-11-24",
     "timestamp": "2026-11-24T21:32:38+00:00",
     "summary": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent."
-  },
-  {
-    "id": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-    "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-    "link": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-24",
-    "timestamp": "2026-11-24T21:19:52+00:00",
-    "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data."
   },
   {
     "id": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
