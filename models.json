@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T00:24:15.534315+00:00",
+  "last_updated": "2026-11-29T08:34:39.844603+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -52,29 +52,29 @@
       "trend": "up"
     },
     {
-      "name": "GigaChat4-708B-A41B",
-      "company": "ai-sage",
+      "name": "Inkling-2-Mini-abliterated-GGUF",
+      "company": "orcarouter",
       "type": "Open Source",
       "score": 83.5,
       "trend": "flat"
     },
     {
-      "name": "Inkling-2-Mini-abliterated-GGUF",
-      "company": "orcarouter",
+      "name": "GigaChat4-708B-A41B",
+      "company": "ai-sage",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
     },
     {
-      "name": "LingSante-3.1-flash",
-      "company": "inclusionAI",
+      "name": "Raon-1-mini",
+      "company": "KRAFTON",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
     },
     {
-      "name": "Raon-1-mini",
-      "company": "KRAFTON",
+      "name": "LingSante-3.1-flash",
+      "company": "inclusionAI",
       "type": "Open Source",
       "score": 82.0,
       "trend": "flat"
