@@ -1,5 +1,14 @@
 [
   {
+    "id": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "source": "TechCrunch AI",
+    "date": "2026-11-28",
+    "timestamp": "2026-11-28T20:45:00+00:00",
+    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+  },
+  {
     "id": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
     "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
@@ -232,15 +241,6 @@
     "date": "2026-11-24",
     "timestamp": "2026-11-24T21:19:52+00:00",
     "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data."
-  },
-  {
-    "id": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-    "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-    "link": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-24",
-    "timestamp": "2026-11-24T18:30:42+00:00",
-    "summary": "Anthropic’s post-IPO slump could put pressure on AI startup valuations."
   },
   {
     "id": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
