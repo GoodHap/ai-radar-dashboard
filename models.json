@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T07:53:48.270279+00:00",
+  "last_updated": "2026-11-30T21:09:41.960260+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -59,15 +59,15 @@
       "trend": "flat"
     },
     {
-      "name": "Raon-1-mini",
-      "company": "KRAFTON",
+      "name": "Xing4.1-Preview-NVFP4",
+      "company": "XingChen-AGI",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
     },
     {
-      "name": "Kolibri-1.1",
-      "company": "Aleph-Alpha",
+      "name": "Raon-1-mini",
+      "company": "KRAFTON",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
@@ -87,8 +87,8 @@
       "trend": "flat"
     },
     {
-      "name": "LFM3-1.7B",
-      "company": "LiquidAI",
+      "name": "Kolibri-1.1",
+      "company": "Aleph-Alpha",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"

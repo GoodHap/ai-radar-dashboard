@@ -1,5 +1,149 @@
 [
   {
+    "id": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+    "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+    "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T20:09:28+00:00",
+    "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "title": "How agents are reshaping software engineering",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "source": "Google AI",
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T17:00:00+00:00",
+    "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt."
+  },
+  {
+    "id": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+    "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T17:00:00+00:00",
+    "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
+  },
+  {
+    "id": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+    "title": "Google backtracks on controversial AI training policy",
+    "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T16:44:41+00:00",
+    "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/olmicro",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "link": "https://huggingface.co/blog/allenai/olmicro",
+    "source": "Hugging Face",
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T16:17:39+00:00",
+    "summary": ""
+  },
+  {
+    "id": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+    "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T16:15:45+00:00",
+    "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
+  },
+  {
+    "id": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T15:59:45+00:00",
+    "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
+  },
+  {
+    "id": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+    "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+    "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T15:45:19+00:00",
+    "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer."
+  },
+  {
+    "id": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "source": "Hugging Face",
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T15:10:01+00:00",
+    "summary": ""
+  },
+  {
+    "id": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+    "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T15:05:53+00:00",
+    "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets."
+  },
+  {
+    "id": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "source": "Google AI",
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T15:00:00+00:00",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\" />Manage your Google data with a new setting that lets you opt out of AI t"
+  },
+  {
+    "id": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+    "title": "This startup uses AI to predict building and bridge collapses from space",
+    "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T14:23:06+00:00",
+    "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts."
+  },
+  {
+    "id": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+    "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T14:11:43+00:00",
+    "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue."
+  },
+  {
+    "id": "https://huggingface.co/blog/nvidia/autofa",
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "link": "https://huggingface.co/blog/nvidia/autofa",
+    "source": "Hugging Face",
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T13:56:10+00:00",
+    "summary": ""
+  },
+  {
+    "id": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+    "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T13:47:50+00:00",
+    "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools."
+  },
+  {
+    "id": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "title": "Edge AI in wonderland",
+    "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "source": "Hugging Face",
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T11:16:32+00:00",
+    "summary": ""
+  },
+  {
     "id": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
     "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
     "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
@@ -69,7 +213,7 @@
     "source": "TechCrunch AI",
     "date": "2026-11-26",
     "timestamp": "2026-11-26T20:03:54+00:00",
-    "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
+    "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia as the U.S. tightens its push to keep AI chips out of China."
   },
   {
     "id": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
@@ -87,15 +231,6 @@
     "source": "Hugging Face",
     "date": "2026-11-26",
     "timestamp": "2026-11-26T11:37:17+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-    "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-    "source": "Hugging Face",
-    "date": "2026-11-26",
-    "timestamp": "2026-11-26T05:05:36+00:00",
     "summary": ""
   },
   {
@@ -126,78 +261,6 @@
     "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
   },
   {
-    "id": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-    "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-    "link": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-25",
-    "timestamp": "2026-11-25T19:54:57+00:00",
-    "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences."
-  },
-  {
-    "id": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-    "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-    "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-25",
-    "timestamp": "2026-11-25T19:44:24+00:00",
-    "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model devel"
-  },
-  {
-    "id": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-    "title": "Where scientists draw the line on AI agents",
-    "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-    "source": "Hugging Face",
-    "date": "2026-11-25",
-    "timestamp": "2026-11-25T18:52:55+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-    "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-    "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-25",
-    "timestamp": "2026-11-25T18:11:46+00:00",
-    "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional develop"
-  },
-  {
-    "id": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-    "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-    "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-25",
-    "timestamp": "2026-11-25T17:35:58+00:00",
-    "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said."
-  },
-  {
-    "id": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-    "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-    "link": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-25",
-    "timestamp": "2026-11-25T15:41:43+00:00",
-    "summary": "⁠Nvidia has made clear⁠ it won&#8217;t backstop an AI data center until it&#8217;s nearly ready to run, and that&#8217;s landing just as neoclouds report construction delays and more expensive debt. T"
-  },
-  {
-    "id": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-    "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-    "link": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-25",
-    "timestamp": "2026-11-25T14:10:18+00:00",
-    "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse."
-  },
-  {
-    "id": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-    "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-    "link": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-25",
-    "timestamp": "2026-11-25T13:00:00+00:00",
-    "summary": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurance"
-  },
-  {
     "id": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
     "title": "An Indic Voice Agent with CUGA",
     "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
@@ -207,15 +270,6 @@
     "summary": ""
   },
   {
-    "id": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-    "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-    "link": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-25",
-    "timestamp": "2026-11-25T00:12:02+00:00",
-    "summary": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \""
-  },
-  {
     "id": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
     "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
     "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -223,24 +277,6 @@
     "date": "2026-11-25",
     "timestamp": "2026-11-25T00:00:00+00:00",
     "summary": ""
-  },
-  {
-    "id": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
-    "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-    "link": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-24",
-    "timestamp": "2026-11-24T22:27:52+00:00",
-    "summary": "It's a remarkable stance for a company that spent the last two weeks finding out what happens without its founder."
-  },
-  {
-    "id": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
-    "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
-    "link": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-24",
-    "timestamp": "2026-11-24T21:48:27+00:00",
-    "summary": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company."
   },
   {
     "id": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",

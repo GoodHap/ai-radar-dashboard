@@ -1,4 +1,12 @@
 {
   "global_market_size": "$412B",
-  "funding_events": []
+  "funding_events": [
+    {
+      "date": "2026-11-30",
+      "company": "Next-gen",
+      "amount": "$2.2B",
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+    }
+  ]
 }
