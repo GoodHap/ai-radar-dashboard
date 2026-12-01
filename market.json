@@ -2,6 +2,20 @@
   "global_market_size": "$412B",
   "funding_events": [
     {
+      "date": "2026-12-01",
+      "company": "India",
+      "amount": "$27M",
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "AI",
+      "amount": "$500M",
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+    },
+    {
       "date": "2026-11-30",
       "company": "Next-gen",
       "amount": "$2.2B",

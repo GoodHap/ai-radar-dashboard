@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+    "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+    "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-01",
+    "timestamp": "2026-12-01T08:30:00+00:00",
+    "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+    "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+    "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-01",
+    "timestamp": "2026-12-01T08:00:00+00:00",
+    "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
+  },
+  {
+    "id": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "source": "Hugging Face",
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T22:15:02+00:00",
+    "summary": ""
+  },
+  {
+    "id": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+    "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T21:17:40+00:00",
+    "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement."
+  },
+  {
     "id": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
     "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
     "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
@@ -216,15 +252,6 @@
     "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia as the U.S. tightens its push to keep AI chips out of China."
   },
   {
-    "id": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-    "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-26",
-    "timestamp": "2026-11-26T16:00:00+00:00",
-    "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
-  },
-  {
     "id": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
     "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
     "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -241,24 +268,6 @@
     "date": "2026-11-26",
     "timestamp": "2026-11-26T00:00:00+00:00",
     "summary": ""
-  },
-  {
-    "id": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-    "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-    "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-25",
-    "timestamp": "2026-11-25T22:44:32+00:00",
-    "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating."
-  },
-  {
-    "id": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-    "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-    "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-25",
-    "timestamp": "2026-11-25T20:03:27+00:00",
-    "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
   },
   {
     "id": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
@@ -403,14 +412,5 @@
     "date": "2026-11-16",
     "timestamp": "2026-11-16T14:00:00+00:00",
     "summary": "tbd"
-  },
-  {
-    "id": "https://huggingface.co/blog/openrouter",
-    "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-    "link": "https://huggingface.co/blog/openrouter",
-    "source": "Hugging Face",
-    "date": "2026-11-16",
-    "timestamp": "2026-11-16T00:00:00+00:00",
-    "summary": ""
   }
 ]

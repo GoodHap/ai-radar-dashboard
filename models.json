@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T21:09:41.960260+00:00",
+  "last_updated": "2026-12-01T10:37:47.271050+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -45,8 +45,8 @@
       "trend": "up"
     },
     {
-      "name": "ERNIE-5.5-Flash-Preview",
-      "company": "baidu",
+      "name": "Xing4.1-Preview-NVFP4",
+      "company": "XingChen-AGI",
       "type": "Open Source",
       "score": 84.0,
       "trend": "up"
@@ -59,8 +59,8 @@
       "trend": "flat"
     },
     {
-      "name": "Xing4.1-Preview-NVFP4",
-      "company": "XingChen-AGI",
+      "name": "ERNIE-5.5-Flash-Preview",
+      "company": "baidu",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
@@ -87,8 +87,8 @@
       "trend": "flat"
     },
     {
-      "name": "Kolibri-1.1",
-      "company": "Aleph-Alpha",
+      "name": "LFM3-1.7B",
+      "company": "LiquidAI",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"
