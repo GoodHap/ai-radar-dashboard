@@ -3,6 +3,27 @@
   "funding_events": [
     {
       "date": "2026-12-01",
+      "company": "SpaceX",
+      "amount": "$19 BILLION",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "Once",
+      "amount": "$1B",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "FoodMarble",
+      "amount": "$8.9M",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
+    },
+    {
+      "date": "2026-12-01",
       "company": "India",
       "amount": "$27M",
       "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
@@ -12,15 +33,8 @@
       "date": "2026-12-01",
       "company": "AI",
       "amount": "$500M",
-      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
       "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
-    },
-    {
-      "date": "2026-11-30",
-      "company": "Next-gen",
-      "amount": "$2.2B",
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
     }
   ]
 }

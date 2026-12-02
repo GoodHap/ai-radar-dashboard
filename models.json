@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T10:37:47.271050+00:00",
+  "last_updated": "2026-12-02T08:42:39.507894+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -31,43 +31,43 @@
       "trend": "up"
     },
     {
+      "name": "Ergo",
+      "company": "Amazon-FMR",
+      "type": "Open Source",
+      "score": 85.0,
+      "trend": "up"
+    },
+    {
       "name": "Ternary-Bonsai-2.5-27B-GGUF",
       "company": "prism-ml",
       "type": "Open Source",
-      "score": 85.0,
+      "score": 84.5,
       "trend": "up"
     },
     {
       "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
       "company": "ISTA-DASLab",
       "type": "Open Source",
-      "score": 84.5,
-      "trend": "up"
-    },
-    {
-      "name": "Xing4.1-Preview-NVFP4",
-      "company": "XingChen-AGI",
-      "type": "Open Source",
       "score": 84.0,
       "trend": "up"
     },
     {
-      "name": "Inkling-2-Mini-abliterated-GGUF",
-      "company": "orcarouter",
+      "name": "cellgemma-e4b",
+      "company": "google",
       "type": "Open Source",
       "score": 83.5,
       "trend": "flat"
     },
     {
-      "name": "ERNIE-5.5-Flash-Preview",
-      "company": "baidu",
+      "name": "Inkling-2-Mini-abliterated-GGUF",
+      "company": "orcarouter",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
     },
     {
-      "name": "Raon-1-mini",
-      "company": "KRAFTON",
+      "name": "GigaChat4-708B-A41B",
+      "company": "ai-sage",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
@@ -80,22 +80,22 @@
       "trend": "flat"
     },
     {
-      "name": "GigaChat4-708B-A41B",
+      "name": "GigaChat4-37B-A4B-GGUF",
       "company": "ai-sage",
       "type": "Open Source",
       "score": 81.5,
       "trend": "flat"
     },
     {
-      "name": "LFM3-1.7B",
-      "company": "LiquidAI",
+      "name": "GigaChat4-37B-A4B",
+      "company": "ai-sage",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"
     },
     {
-      "name": "GigaChat4-37B-A4B",
-      "company": "ai-sage",
+      "name": "InfiX-V1-base",
+      "company": "InfiX-ai",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
