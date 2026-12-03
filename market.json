@@ -2,6 +2,20 @@
   "global_market_size": "$412B",
   "funding_events": [
     {
+      "date": "2026-12-02",
+      "company": "Ambani’s",
+      "amount": "$480M",
+      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
+    },
+    {
+      "date": "2026-12-02",
+      "company": "Sequoia,",
+      "amount": "$75M",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+    },
+    {
       "date": "2026-12-01",
       "company": "SpaceX",
       "amount": "$19 BILLION",
@@ -14,27 +28,6 @@
       "amount": "$1B",
       "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
       "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
-    },
-    {
-      "date": "2026-12-01",
-      "company": "FoodMarble",
-      "amount": "$8.9M",
-      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-      "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
-    },
-    {
-      "date": "2026-12-01",
-      "company": "India",
-      "amount": "$27M",
-      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
-    },
-    {
-      "date": "2026-12-01",
-      "company": "AI",
-      "amount": "$500M",
-      "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
-      "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T08:42:39.507894+00:00",
+  "last_updated": "2026-12-03T11:15:16.077020+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -59,29 +59,29 @@
       "trend": "flat"
     },
     {
-      "name": "Inkling-2-Mini-abliterated-GGUF",
-      "company": "orcarouter",
+      "name": "GigaChat4-708B-A41B",
+      "company": "ai-sage",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
     },
     {
-      "name": "GigaChat4-708B-A41B",
-      "company": "ai-sage",
+      "name": "Inkling-2-Mini-3D-Coder",
+      "company": "ccore",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
     },
     {
-      "name": "Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
-      "company": "AtomicChat",
+      "name": "GigaChat4-37B-A4B-GGUF",
+      "company": "ai-sage",
       "type": "Open Source",
       "score": 82.0,
       "trend": "flat"
     },
     {
-      "name": "GigaChat4-37B-A4B-GGUF",
-      "company": "ai-sage",
+      "name": "Ergo-Uncensored",
+      "company": "OpenUncensored",
       "type": "Open Source",
       "score": 81.5,
       "trend": "flat"
@@ -94,8 +94,8 @@
       "trend": "flat"
     },
     {
-      "name": "InfiX-V1-base",
-      "company": "InfiX-ai",
+      "name": "Meta-Llama-3-8B-Instruct",
+      "company": "meta-llama",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"

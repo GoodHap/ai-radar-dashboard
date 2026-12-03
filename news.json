@@ -1,5 +1,140 @@
 [
   {
+    "id": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "source": "Hugging Face",
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T05:01:31+00:00",
+    "summary": ""
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+    "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T02:10:36+00:00",
+    "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+    "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+    "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T20:46:53+00:00",
+    "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T19:29:16+00:00",
+    "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+    "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T17:02:00+00:00",
+    "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+    "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T16:55:23+00:00",
+    "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+    "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T16:00:00+00:00",
+    "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/molmoweb2",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "link": "https://huggingface.co/blog/allenai/molmoweb2",
+    "source": "Hugging Face",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T15:59:23+00:00",
+    "summary": ""
+  },
+  {
+    "id": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "source": "Hugging Face",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T15:06:47+00:00",
+    "summary": ""
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+    "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T14:35:00+00:00",
+    "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "title": "AWS is making Anthropic Claude available on-premises for the first time",
+    "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T14:00:00+00:00",
+    "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+    "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+    "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T13:01:50+00:00",
+    "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+    "title": "Motional goes driverless in Las Vegas",
+    "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T13:00:00+00:00",
+    "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+    "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T13:00:00+00:00",
+    "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research."
+  },
+  {
+    "id": "https://huggingface.co/blog/voice-code-bench",
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "link": "https://huggingface.co/blog/voice-code-bench",
+    "source": "Hugging Face",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T00:00:00+00:00",
+    "summary": ""
+  },
+  {
     "id": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
     "title": "The unfolding Jensen Huang scandal: a timeline",
     "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
@@ -81,33 +216,6 @@
     "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
   },
   {
-    "id": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-    "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-    "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01",
-    "timestamp": "2026-12-01T17:15:52+00:00",
-    "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-    "title": "Google expands its tools for publishers as search traffic dries up",
-    "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01",
-    "timestamp": "2026-12-01T16:01:24+00:00",
-    "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic."
-  },
-  {
-    "id": "https://huggingface.co/blog/allenai/dr-tulu2",
-    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-    "link": "https://huggingface.co/blog/allenai/dr-tulu2",
-    "source": "Hugging Face",
-    "date": "2026-12-01",
-    "timestamp": "2026-12-01T15:56:55+00:00",
-    "summary": ""
-  },
-  {
     "id": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
     "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
     "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
@@ -115,42 +223,6 @@
     "date": "2026-12-01",
     "timestamp": "2026-12-01T15:50:26+00:00",
     "summary": ""
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-    "title": "Huang defends China chip strategy, denies national security violations",
-    "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01",
-    "timestamp": "2026-12-01T15:10:22+00:00",
-    "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset ami"
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-    "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-    "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01",
-    "timestamp": "2026-12-01T14:00:00+00:00",
-    "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals"
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-    "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-    "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01",
-    "timestamp": "2026-12-01T08:30:00+00:00",
-    "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-    "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
-    "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01",
-    "timestamp": "2026-12-01T08:00:00+00:00",
-    "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
   },
   {
     "id": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
@@ -162,24 +234,6 @@
     "summary": ""
   },
   {
-    "id": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-    "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-30",
-    "timestamp": "2026-11-30T21:17:40+00:00",
-    "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement."
-  },
-  {
-    "id": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-    "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-    "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-30",
-    "timestamp": "2026-11-30T20:09:28+00:00",
-    "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
-  },
-  {
     "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
     "title": "How agents are reshaping software engineering",
     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
@@ -187,33 +241,6 @@
     "date": "2026-11-30",
     "timestamp": "2026-11-30T17:00:00+00:00",
     "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt."
-  },
-  {
-    "id": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-    "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-30",
-    "timestamp": "2026-11-30T17:00:00+00:00",
-    "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
-  },
-  {
-    "id": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-    "title": "Google backtracks on controversial AI training policy",
-    "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-30",
-    "timestamp": "2026-11-30T16:44:41+00:00",
-    "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
-  },
-  {
-    "id": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-    "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-30",
-    "timestamp": "2026-11-30T16:15:45+00:00",
-    "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
   },
   {
     "id": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
@@ -376,32 +403,5 @@
     "date": "2026-11-18",
     "timestamp": "2026-11-18T17:00:00+00:00",
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp\" />The Google Gemini app now supports lower-memory Android device"
-  },
-  {
-    "id": "https://huggingface.co/blog/moe-expert-streaming",
-    "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-    "link": "https://huggingface.co/blog/moe-expert-streaming",
-    "source": "Hugging Face",
-    "date": "2026-11-18",
-    "timestamp": "2026-11-18T00:00:00+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/rumble-2-flash",
-    "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-    "link": "https://huggingface.co/blog/rumble-2-flash",
-    "source": "Hugging Face",
-    "date": "2026-11-18",
-    "timestamp": "2026-11-18T00:00:00+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-    "title": "Put Gemini to work for you",
-    "link": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-    "source": "Google AI",
-    "date": "2026-11-17",
-    "timestamp": "2026-11-17T17:00:00+00:00",
-    "summary": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\"."
   }
 ]
