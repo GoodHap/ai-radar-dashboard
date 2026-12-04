@@ -1,5 +1,149 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-04",
+    "timestamp": "2026-12-04T00:35:52+00:00",
+    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-04",
+    "timestamp": "2026-12-04T00:14:12+00:00",
+    "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
+  },
+  {
+    "id": "https://huggingface.co/blog/qwen4",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "link": "https://huggingface.co/blog/qwen4",
+    "source": "Hugging Face",
+    "date": "2026-12-04",
+    "timestamp": "2026-12-04T00:00:00+00:00",
+    "summary": ""
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T22:22:38+00:00",
+    "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "title": "The most important indicator in AI hasn’t turned red yet",
+    "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T19:59:55+00:00",
+    "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T19:52:11+00:00",
+    "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "source": "Google AI",
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T18:00:00+00:00",
+    "summary": "Mid-conversation instruction and tool changes preview"
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+    "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T17:36:34+00:00",
+    "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee."
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "title": "The latest AI news we announced in November 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "source": "Google AI",
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T17:00:00+00:00",
+    "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates"
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T16:40:08+00:00",
+    "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nv"
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+    "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T16:27:49+00:00",
+    "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million."
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/molmo3",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "link": "https://huggingface.co/blog/allenai/molmo3",
+    "source": "Hugging Face",
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T15:55:32+00:00",
+    "summary": ""
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+    "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T15:48:02+00:00",
+    "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and politica"
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+    "title": "Dew’s new web browser is an Arc alternative with AI agents",
+    "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T15:17:42+00:00",
+    "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+    "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+    "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T14:20:33+00:00",
+    "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic."
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "source": "Google AI",
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T14:00:00+00:00",
+    "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an"
+  },
+  {
     "id": "https://huggingface.co/blog/qvac/visionpsy2-blog",
     "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
     "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
@@ -63,15 +207,6 @@
     "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
   },
   {
-    "id": "https://huggingface.co/blog/allenai/molmoweb2",
-    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-    "link": "https://huggingface.co/blog/allenai/molmoweb2",
-    "source": "Hugging Face",
-    "date": "2026-12-02",
-    "timestamp": "2026-12-02T15:59:23+00:00",
-    "summary": ""
-  },
-  {
     "id": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
     "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
     "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
@@ -108,24 +243,6 @@
     "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
   },
   {
-    "id": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-    "title": "Motional goes driverless in Las Vegas",
-    "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-02",
-    "timestamp": "2026-12-02T13:00:00+00:00",
-    "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-    "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-02",
-    "timestamp": "2026-12-02T13:00:00+00:00",
-    "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research."
-  },
-  {
     "id": "https://huggingface.co/blog/voice-code-bench",
     "title": "Voice Code Bench joins the Open ASR Leaderboard",
     "link": "https://huggingface.co/blog/voice-code-bench",
@@ -133,87 +250,6 @@
     "date": "2026-12-02",
     "timestamp": "2026-12-02T00:00:00+00:00",
     "summary": ""
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-    "title": "The unfolding Jensen Huang scandal: a timeline",
-    "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01",
-    "timestamp": "2026-12-01T23:45:58+00:00",
-    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-    "title": "You can now use Claude by talking to your Apple Watch",
-    "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01",
-    "timestamp": "2026-12-01T23:25:16+00:00",
-    "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-    "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01",
-    "timestamp": "2026-12-01T21:31:12+00:00",
-    "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-    "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01",
-    "timestamp": "2026-12-01T21:21:29+00:00",
-    "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-    "title": "There’s a lot of open-source robotics data all of a sudden",
-    "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01",
-    "timestamp": "2026-12-01T20:50:04+00:00",
-    "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-    "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01",
-    "timestamp": "2026-12-01T20:16:23+00:00",
-    "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-    "title": "Meta’s Muse Charm is officially on sale",
-    "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01",
-    "timestamp": "2026-12-01T20:11:18+00:00",
-    "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-    "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01",
-    "timestamp": "2026-12-01T18:59:25+00:00",
-    "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomo"
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-    "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01",
-    "timestamp": "2026-12-01T17:45:00+00:00",
-    "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
   },
   {
     "id": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
@@ -276,6 +312,15 @@
     "source": "Hugging Face",
     "date": "2026-11-30",
     "timestamp": "2026-11-30T11:16:32+00:00",
+    "summary": ""
+  },
+  {
+    "id": "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "title": "Evaluating agents entirely on the Hub",
+    "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "source": "Hugging Face",
+    "date": "2026-11-28",
+    "timestamp": "2026-11-28T00:00:00+00:00",
     "summary": ""
   },
   {
@@ -376,32 +421,5 @@
     "date": "2026-11-19",
     "timestamp": "2026-11-19T17:00:00+00:00",
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Dialogues.max-600x600.format-webp.webp\" />Walter Isaacson joins Google to discuss how history’s greatest innovators inspire cr"
-  },
-  {
-    "id": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-    "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-    "link": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-    "source": "Hugging Face",
-    "date": "2026-11-18",
-    "timestamp": "2026-11-18T19:54:56+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-    "title": "Why your fine-tuning job takes longer than the FLOPs say",
-    "link": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-    "source": "Hugging Face",
-    "date": "2026-11-18",
-    "timestamp": "2026-11-18T18:53:43+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-    "title": "The Gemini app is now available on lower-memory Android devices.",
-    "link": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-    "source": "Google AI",
-    "date": "2026-11-18",
-    "timestamp": "2026-11-18T17:00:00+00:00",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp\" />The Google Gemini app now supports lower-memory Android device"
   }
 ]

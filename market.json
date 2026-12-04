@@ -2,32 +2,18 @@
   "global_market_size": "$412B",
   "funding_events": [
     {
+      "date": "2026-12-03",
+      "company": "Aikido",
+      "amount": "$4B",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+    },
+    {
       "date": "2026-12-02",
       "company": "Ambani’s",
       "amount": "$480M",
       "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
       "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
-    },
-    {
-      "date": "2026-12-02",
-      "company": "Sequoia,",
-      "amount": "$75M",
-      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
-    },
-    {
-      "date": "2026-12-01",
-      "company": "SpaceX",
-      "amount": "$19 BILLION",
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
-    },
-    {
-      "date": "2026-12-01",
-      "company": "Once",
-      "amount": "$1B",
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
     }
   ]
 }

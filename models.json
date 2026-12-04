@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T11:15:16.077020+00:00",
+  "last_updated": "2026-12-04T07:43:36.148508+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -45,57 +45,57 @@
       "trend": "up"
     },
     {
-      "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
-      "company": "ISTA-DASLab",
+      "name": "cellgemma-e4b",
+      "company": "google",
       "type": "Open Source",
       "score": 84.0,
       "trend": "up"
     },
     {
-      "name": "cellgemma-e4b",
-      "company": "google",
+      "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
+      "company": "ISTA-DASLab",
       "type": "Open Source",
       "score": 83.5,
       "trend": "flat"
     },
     {
-      "name": "GigaChat4-708B-A41B",
-      "company": "ai-sage",
+      "name": "MiniCPM5-15B-A2.5B",
+      "company": "openbmb",
       "type": "Open Source",
       "score": 83.0,
-      "trend": "flat"
-    },
-    {
-      "name": "Inkling-2-Mini-3D-Coder",
-      "company": "ccore",
-      "type": "Open Source",
-      "score": 82.5,
-      "trend": "flat"
-    },
-    {
-      "name": "GigaChat4-37B-A4B-GGUF",
-      "company": "ai-sage",
-      "type": "Open Source",
-      "score": 82.0,
       "trend": "flat"
     },
     {
       "name": "Ergo-Uncensored",
       "company": "OpenUncensored",
       "type": "Open Source",
+      "score": 82.5,
+      "trend": "flat"
+    },
+    {
+      "name": "flint-v1.1",
+      "company": "RecursiveSI",
+      "type": "Open Source",
+      "score": 82.0,
+      "trend": "flat"
+    },
+    {
+      "name": "KLM-1.6-Chat",
+      "company": "MinimaLabs",
+      "type": "Open Source",
       "score": 81.5,
       "trend": "flat"
     },
     {
-      "name": "GigaChat4-37B-A4B",
-      "company": "ai-sage",
+      "name": "InfiX-V1-base",
+      "company": "InfiX-ai",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"
     },
     {
-      "name": "Meta-Llama-3-8B-Instruct",
-      "company": "meta-llama",
+      "name": "MiniCPM5-15B-A2.5B-GGUF",
+      "company": "openbmb",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
