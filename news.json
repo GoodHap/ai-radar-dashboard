@@ -1,5 +1,23 @@
 [
   {
+    "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "source": "Hugging Face",
+    "date": "2026-12-04",
+    "timestamp": "2026-12-04T15:30:06+00:00",
+    "summary": ""
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-04",
+    "timestamp": "2026-12-04T13:00:00+00:00",
+    "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+  },
+  {
     "id": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
     "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
     "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
@@ -232,15 +250,6 @@
     "date": "2026-12-02",
     "timestamp": "2026-12-02T14:00:00+00:00",
     "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-    "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-    "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-02",
-    "timestamp": "2026-12-02T13:01:50+00:00",
-    "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
   },
   {
     "id": "https://huggingface.co/blog/voice-code-bench",

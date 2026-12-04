@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T07:43:36.148508+00:00",
+  "last_updated": "2026-12-04T16:50:47.814227+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -66,29 +66,29 @@
       "trend": "flat"
     },
     {
-      "name": "Ergo-Uncensored",
-      "company": "OpenUncensored",
+      "name": "flint-v1.1",
+      "company": "RecursiveSI",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
     },
     {
-      "name": "flint-v1.1",
-      "company": "RecursiveSI",
+      "name": "Ergo-Uncensored",
+      "company": "OpenUncensored",
       "type": "Open Source",
       "score": 82.0,
       "trend": "flat"
     },
     {
-      "name": "KLM-1.6-Chat",
-      "company": "MinimaLabs",
+      "name": "Qwen4-35B-A3B-abliterated-GGUF",
+      "company": "orcarouter",
       "type": "Open Source",
       "score": 81.5,
       "trend": "flat"
     },
     {
-      "name": "InfiX-V1-base",
-      "company": "InfiX-ai",
+      "name": "KLM-1.6-Chat",
+      "company": "MinimaLabs",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"
