@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T07:22:25.958277+00:00",
+  "last_updated": "2026-12-05T17:00:18.319891+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -66,15 +66,15 @@
       "trend": "flat"
     },
     {
-      "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
-      "company": "ISTA-DASLab",
+      "name": "flung-8b",
+      "company": "black-forest-labs",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
     },
     {
-      "name": "flung-8b",
-      "company": "black-forest-labs",
+      "name": "Qwen4-35B-A3B-Strata",
+      "company": "strata-engine",
       "type": "Open Source",
       "score": 82.0,
       "trend": "flat"
@@ -87,8 +87,8 @@
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-Strata",
-      "company": "strata-engine",
+      "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
+      "company": "ISTA-DASLab",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"
