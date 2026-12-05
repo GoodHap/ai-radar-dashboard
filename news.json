@@ -1,5 +1,23 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-05",
+    "timestamp": "2026-12-05T20:22:40+00:00",
+    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-05",
+    "timestamp": "2026-12-05T18:51:03+00:00",
+    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+  },
+  {
     "id": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
     "title": "Jensen Huang does not recall",
     "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
@@ -223,24 +241,6 @@
     "date": "2026-12-03",
     "timestamp": "2026-12-03T05:01:31+00:00",
     "summary": ""
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-    "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-03",
-    "timestamp": "2026-12-03T02:10:36+00:00",
-    "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-    "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-    "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-02",
-    "timestamp": "2026-12-02T20:46:53+00:00",
-    "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
   },
   {
     "id": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
