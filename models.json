@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T23:45:34.346088+00:00",
+  "last_updated": "2026-12-05T07:22:25.958277+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -73,29 +73,29 @@
       "trend": "flat"
     },
     {
-      "name": "Ergo-Uncensored",
-      "company": "OpenUncensored",
+      "name": "flung-8b",
+      "company": "black-forest-labs",
       "type": "Open Source",
       "score": 82.0,
       "trend": "flat"
     },
     {
-      "name": "flint-v1.1",
-      "company": "RecursiveSI",
+      "name": "Ergo-Uncensored",
+      "company": "OpenUncensored",
       "type": "Open Source",
       "score": 81.5,
       "trend": "flat"
     },
     {
-      "name": "Inkling-2-Mini-3D-Coder",
-      "company": "ccore",
+      "name": "Qwen4-35B-A3B-Strata",
+      "company": "strata-engine",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"
     },
     {
-      "name": "Inkling-2-Mini-abliterated-GGUF",
-      "company": "orcarouter",
+      "name": "flint-v1.1",
+      "company": "RecursiveSI",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"

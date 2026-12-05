@@ -2,6 +2,13 @@
   "global_market_size": "$412B",
   "funding_events": [
     {
+      "date": "2026-12-05",
+      "company": "OpenAI’s",
+      "amount": "$50B",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    },
+    {
       "date": "2026-12-04",
       "company": "TSMC",
       "amount": "$100B",
