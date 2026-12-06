@@ -2,6 +2,13 @@
   "global_market_size": "$412B",
   "funding_events": [
     {
+      "date": "2026-12-06",
+      "company": "Vibe-coding",
+      "amount": "$100M",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    },
+    {
       "date": "2026-12-05",
       "company": "OpenAI’s",
       "amount": "$50B",
@@ -14,13 +21,6 @@
       "amount": "$100B",
       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
       "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
-    },
-    {
-      "date": "2026-12-03",
-      "company": "Aikido",
-      "amount": "$4B",
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
     }
   ]
 }
