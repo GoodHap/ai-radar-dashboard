@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T23:57:40.886651+00:00",
+  "last_updated": "2026-12-06T07:14:46.328482+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -52,15 +52,15 @@
       "trend": "up"
     },
     {
-      "name": "MiniCPM5-15B-A2.5B",
-      "company": "openbmb",
+      "name": "Qwen4-35B-A3B-abliterated-GGUF",
+      "company": "orcarouter",
       "type": "Open Source",
       "score": 83.5,
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-abliterated-GGUF",
-      "company": "orcarouter",
+      "name": "MiniCPM5-15B-A2.5B",
+      "company": "openbmb",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
