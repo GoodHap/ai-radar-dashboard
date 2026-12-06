@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T07:14:46.328482+00:00",
+  "last_updated": "2026-12-06T16:57:35.611700+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -38,22 +38,22 @@
       "trend": "up"
     },
     {
-      "name": "Ternary-Bonsai-2.5-27B-GGUF",
-      "company": "prism-ml",
+      "name": "cellgemma-e4b",
+      "company": "google",
       "type": "Open Source",
       "score": 84.5,
       "trend": "up"
     },
     {
-      "name": "cellgemma-e4b",
-      "company": "google",
+      "name": "Ternary-Bonsai-2.5-27B-GGUF",
+      "company": "prism-ml",
       "type": "Open Source",
       "score": 84.0,
       "trend": "up"
     },
     {
-      "name": "Qwen4-35B-A3B-abliterated-GGUF",
-      "company": "orcarouter",
+      "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "company": "ISTA-DASLab",
       "type": "Open Source",
       "score": 83.5,
       "trend": "flat"
@@ -66,36 +66,36 @@
       "trend": "flat"
     },
     {
-      "name": "flung-8b",
-      "company": "black-forest-labs",
+      "name": "Qwen4-35B-A3B-Strata",
+      "company": "strata-engine",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-Strata",
-      "company": "strata-engine",
+      "name": "flung-8b",
+      "company": "black-forest-labs",
       "type": "Open Source",
       "score": 82.0,
+      "trend": "flat"
+    },
+    {
+      "name": "Qwen4-35B-A3B-abliterated-GGUF",
+      "company": "orcarouter",
+      "type": "Open Source",
+      "score": 81.5,
       "trend": "flat"
     },
     {
       "name": "Ergo-Uncensored",
       "company": "OpenUncensored",
       "type": "Open Source",
-      "score": 81.5,
+      "score": 81.0,
       "trend": "flat"
     },
     {
       "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
       "company": "ISTA-DASLab",
-      "type": "Open Source",
-      "score": 81.0,
-      "trend": "flat"
-    },
-    {
-      "name": "flint-v1.1",
-      "company": "RecursiveSI",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
