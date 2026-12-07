@@ -2,6 +2,13 @@
   "global_market_size": "$412B",
   "funding_events": [
     {
+      "date": "2026-12-07",
+      "company": "QIZ",
+      "amount": "$19M",
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
+    },
+    {
       "date": "2026-12-06",
       "company": "Vibe-coding",
       "amount": "$100M",

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T07:45:23.262239+00:00",
+  "last_updated": "2026-12-07T21:41:45.534062+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -38,57 +38,57 @@
       "trend": "up"
     },
     {
-      "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "company": "ISTA-DASLab",
+      "name": "cellgemma-e4b",
+      "company": "google",
       "type": "Open Source",
       "score": 84.5,
       "trend": "up"
     },
     {
-      "name": "cellgemma-e4b",
-      "company": "google",
+      "name": "MiniCPM5-15B-A2.5B",
+      "company": "openbmb",
       "type": "Open Source",
       "score": 84.0,
       "trend": "up"
     },
     {
-      "name": "Qwen4-35B-A3B-Strata",
-      "company": "strata-engine",
-      "type": "Open Source",
-      "score": 83.5,
-      "trend": "flat"
-    },
-    {
-      "name": "MiniCPM5-15B-A2.5B",
-      "company": "openbmb",
-      "type": "Open Source",
-      "score": 83.0,
-      "trend": "flat"
-    },
-    {
       "name": "flung-8b",
       "company": "black-forest-labs",
       "type": "Open Source",
-      "score": 82.5,
+      "score": 83.5,
       "trend": "flat"
     },
     {
       "name": "Qwen4-35B-A3B-abliterated-GGUF",
       "company": "orcarouter",
       "type": "Open Source",
-      "score": 82.0,
+      "score": 83.0,
       "trend": "flat"
     },
     {
       "name": "Ternary-Bonsai-2.5-27B-GGUF",
       "company": "prism-ml",
       "type": "Open Source",
-      "score": 81.5,
+      "score": 82.5,
+      "trend": "flat"
+    },
+    {
+      "name": "Qwen4-35B-A3B-Strata",
+      "company": "strata-engine",
+      "type": "Open Source",
+      "score": 82.0,
       "trend": "flat"
     },
     {
       "name": "Ergo-Uncensored",
       "company": "OpenUncensored",
+      "type": "Open Source",
+      "score": 81.5,
+      "trend": "flat"
+    },
+    {
+      "name": "flint-v1.1",
+      "company": "RecursiveSI",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"
