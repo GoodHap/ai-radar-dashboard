@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T21:41:45.534062+00:00",
+  "last_updated": "2026-12-08T07:31:39.900546+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -52,15 +52,15 @@
       "trend": "up"
     },
     {
-      "name": "flung-8b",
-      "company": "black-forest-labs",
+      "name": "Qwen4-35B-A3B-abliterated-GGUF",
+      "company": "orcarouter",
       "type": "Open Source",
       "score": 83.5,
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-abliterated-GGUF",
-      "company": "orcarouter",
+      "name": "Qwen4-35B-A3B-Strata",
+      "company": "strata-engine",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
@@ -73,8 +73,8 @@
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-Strata",
-      "company": "strata-engine",
+      "name": "flung-8b",
+      "company": "black-forest-labs",
       "type": "Open Source",
       "score": 82.0,
       "trend": "flat"
