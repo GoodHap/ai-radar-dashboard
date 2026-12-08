@@ -2,32 +2,32 @@
   "global_market_size": "$412B",
   "funding_events": [
     {
+      "date": "2026-12-08",
+      "company": "Nothing’s",
+      "amount": "$199 NO",
+      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "Grubhub",
+      "amount": "$6 MILLION",
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "Inco",
+      "amount": "$45 MILLION",
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+    },
+    {
       "date": "2026-12-07",
       "company": "QIZ",
       "amount": "$19M",
       "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
       "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
-    },
-    {
-      "date": "2026-12-06",
-      "company": "Vibe-coding",
-      "amount": "$100M",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
-    },
-    {
-      "date": "2026-12-05",
-      "company": "OpenAI’s",
-      "amount": "$50B",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-    },
-    {
-      "date": "2026-12-04",
-      "company": "TSMC",
-      "amount": "$100B",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
     }
   ]
 }
