@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T20:13:32.122666+00:00",
+  "last_updated": "2026-12-09T05:29:50.585364+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -38,36 +38,36 @@
       "trend": "up"
     },
     {
-      "name": "cellgemma-e4b",
-      "company": "google",
+      "name": "MiniCPM5-15B-A2.5B",
+      "company": "openbmb",
       "type": "Open Source",
       "score": 84.5,
       "trend": "up"
     },
     {
-      "name": "MiniCPM5-15B-A2.5B",
-      "company": "openbmb",
+      "name": "Qwen4-35B-A3B-abliterated-GGUF",
+      "company": "orcarouter",
       "type": "Open Source",
       "score": 84.0,
       "trend": "up"
     },
     {
-      "name": "flung-8b",
-      "company": "black-forest-labs",
+      "name": "cellgemma-e4b",
+      "company": "google",
       "type": "Open Source",
       "score": 83.5,
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-abliterated-GGUF",
-      "company": "orcarouter",
+      "name": "Qwen4-35B-A3B-Strata",
+      "company": "strata-engine",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-Strata",
-      "company": "strata-engine",
+      "name": "flung-8b",
+      "company": "black-forest-labs",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
@@ -87,15 +87,15 @@
       "trend": "flat"
     },
     {
-      "name": "flint-v1.1",
-      "company": "RecursiveSI",
+      "name": "cadence-9b",
+      "company": "abhisheke203",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF",
-      "company": "alesha-pro",
+      "name": "flint-v1.1",
+      "company": "RecursiveSI",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
