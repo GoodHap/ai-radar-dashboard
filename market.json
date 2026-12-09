@@ -2,6 +2,27 @@
   "global_market_size": "$412B",
   "funding_events": [
     {
+      "date": "2026-12-09",
+      "company": "Founder",
+      "amount": "$41M",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+    },
+    {
+      "date": "2026-12-09",
+      "company": "AgentPhone",
+      "amount": "$4.5M",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
+    },
+    {
+      "date": "2026-12-09",
+      "company": "Reflection",
+      "amount": "$12 MILLION",
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+    },
+    {
       "date": "2026-12-08",
       "company": "Concept",
       "amount": "$18M",
@@ -14,20 +35,6 @@
       "amount": "$199 NO",
       "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
       "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Grubhub",
-      "amount": "$6M",
-      "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
-      "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Inco",
-      "amount": "$45 MILLION",
-      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
     }
   ]
 }

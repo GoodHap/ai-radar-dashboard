@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T05:29:50.585364+00:00",
+  "last_updated": "2026-12-09T20:33:36.464351+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -52,36 +52,36 @@
       "trend": "up"
     },
     {
-      "name": "cellgemma-e4b",
-      "company": "google",
-      "type": "Open Source",
-      "score": 83.5,
-      "trend": "flat"
-    },
-    {
       "name": "Qwen4-35B-A3B-Strata",
       "company": "strata-engine",
       "type": "Open Source",
-      "score": 83.0,
+      "score": 83.5,
       "trend": "flat"
     },
     {
       "name": "flung-8b",
       "company": "black-forest-labs",
       "type": "Open Source",
+      "score": 83.0,
+      "trend": "flat"
+    },
+    {
+      "name": "Nanbeige4.3-3B",
+      "company": "Nanbeige",
+      "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
     },
     {
-      "name": "Ternary-Bonsai-2.5-27B-GGUF",
-      "company": "prism-ml",
+      "name": "cellgemma-e4b",
+      "company": "google",
       "type": "Open Source",
       "score": 82.0,
       "trend": "flat"
     },
     {
-      "name": "Ergo-Uncensored",
-      "company": "OpenUncensored",
+      "name": "Ternary-Bonsai-2.5-27B-GGUF",
+      "company": "prism-ml",
       "type": "Open Source",
       "score": 81.5,
       "trend": "flat"
@@ -94,8 +94,8 @@
       "trend": "flat"
     },
     {
-      "name": "flint-v1.1",
-      "company": "RecursiveSI",
+      "name": "Nanbeige4.3-3B-GGUF",
+      "company": "Nanbeige",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
