@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T20:33:36.464351+00:00",
+  "last_updated": "2026-12-10T09:22:09.483736+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -45,29 +45,29 @@
       "trend": "up"
     },
     {
-      "name": "Qwen4-35B-A3B-abliterated-GGUF",
-      "company": "orcarouter",
+      "name": "Qwen4-35B-A3B-Strata",
+      "company": "strata-engine",
       "type": "Open Source",
       "score": 84.0,
       "trend": "up"
     },
     {
-      "name": "Qwen4-35B-A3B-Strata",
-      "company": "strata-engine",
+      "name": "Qwen4-35B-A3B-abliterated-GGUF",
+      "company": "orcarouter",
       "type": "Open Source",
       "score": 83.5,
       "trend": "flat"
     },
     {
-      "name": "flung-8b",
-      "company": "black-forest-labs",
+      "name": "Nanbeige4.3-3B",
+      "company": "Nanbeige",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
     },
     {
-      "name": "Nanbeige4.3-3B",
-      "company": "Nanbeige",
+      "name": "flung-8b",
+      "company": "black-forest-labs",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
@@ -87,15 +87,15 @@
       "trend": "flat"
     },
     {
-      "name": "cadence-9b",
-      "company": "abhisheke203",
+      "name": "MiniCPM5-15B-A2.5B-GGUF",
+      "company": "openbmb",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"
     },
     {
-      "name": "Nanbeige4.3-3B-GGUF",
-      "company": "Nanbeige",
+      "name": "Qwen4-35B-A3B-Dflash2",
+      "company": "RadixArk",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
