@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T09:22:09.483736+00:00",
+  "last_updated": "2026-12-11T03:14:21.863930+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -38,8 +38,8 @@
       "trend": "up"
     },
     {
-      "name": "MiniCPM5-15B-A2.5B",
-      "company": "openbmb",
+      "name": "Nanbeige4.3-3B",
+      "company": "Nanbeige",
       "type": "Open Source",
       "score": 84.5,
       "trend": "up"
@@ -59,8 +59,8 @@
       "trend": "flat"
     },
     {
-      "name": "Nanbeige4.3-3B",
-      "company": "Nanbeige",
+      "name": "MiniCPM5-15B-A2.5B",
+      "company": "openbmb",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
@@ -87,15 +87,15 @@
       "trend": "flat"
     },
     {
-      "name": "MiniCPM5-15B-A2.5B-GGUF",
-      "company": "openbmb",
+      "name": "Qwen4-35B-A3B-Dflash2",
+      "company": "RadixArk",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-Dflash2",
-      "company": "RadixArk",
+      "name": "Nanbeige4.3-3B-GGUF",
+      "company": "Nanbeige",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"

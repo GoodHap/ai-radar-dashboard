@@ -2,6 +2,20 @@
   "global_market_size": "$412B",
   "funding_events": [
     {
+      "date": "2026-12-10",
+      "company": "Sunflower’s",
+      "amount": "$4.2 MILLION",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Palantir",
+      "amount": "$1.35B",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+    },
+    {
       "date": "2026-12-09",
       "company": "AI",
       "amount": "$1.5B",
@@ -21,34 +35,6 @@
       "amount": "$30 MILLION",
       "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
       "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Founder",
-      "amount": "$41M",
-      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "AgentPhone",
-      "amount": "$4.5M",
-      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
-    },
-    {
-      "date": "2026-12-09",
-      "company": "Reflection",
-      "amount": "$12 MILLION",
-      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-      "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
-    },
-    {
-      "date": "2026-12-08",
-      "company": "Concept",
-      "amount": "$18M",
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
     }
   ]
 }
