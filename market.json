@@ -2,6 +2,13 @@
   "global_market_size": "$412B",
   "funding_events": [
     {
+      "date": "2026-12-11",
+      "company": "SpaceX-inspired",
+      "amount": "$320M",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+    },
+    {
       "date": "2026-12-10",
       "company": "Sunflower’s",
       "amount": "$4.2 MILLION",

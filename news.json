@@ -1,12 +1,66 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-11",
+    "timestamp": "2026-12-11T16:10:27+00:00",
+    "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-11",
+    "timestamp": "2026-12-11T16:05:06+00:00",
+    "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sough"
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+    "title": "Jensen Huang had another bad day in Congress",
+    "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-11",
+    "timestamp": "2026-12-11T15:59:27+00:00",
+    "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-11",
+    "timestamp": "2026-12-11T07:41:20+00:00",
+    "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
+  },
+  {
     "id": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
     "title": "Nvidia’s stock gives back its Huang bump entirely",
     "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
     "source": "TechCrunch AI",
     "date": "2026-12-11",
     "timestamp": "2026-12-11T00:55:42+00:00",
-    "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+    "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+  },
+  {
+    "id": "https://huggingface.co/blog/training-swarms-part-2",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "link": "https://huggingface.co/blog/training-swarms-part-2",
+    "source": "Hugging Face",
+    "date": "2026-12-11",
+    "timestamp": "2026-12-11T00:00:00+00:00",
+    "summary": ""
+  },
+  {
+    "id": "https://huggingface.co/blog/hf-s3ream",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "link": "https://huggingface.co/blog/hf-s3ream",
+    "source": "Hugging Face",
+    "date": "2026-12-11",
+    "timestamp": "2026-12-11T00:00:00+00:00",
+    "summary": ""
   },
   {
     "id": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
@@ -243,15 +297,6 @@
     "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters."
   },
   {
-    "id": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-    "title": "AI’s Jevons paradox may be losing steam",
-    "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-09",
-    "timestamp": "2026-12-09T20:04:30+00:00",
-    "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks."
-  },
-  {
     "id": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
     "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
     "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
@@ -259,33 +304,6 @@
     "date": "2026-12-09",
     "timestamp": "2026-12-09T19:14:53+00:00",
     "summary": ""
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-    "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-    "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-09",
-    "timestamp": "2026-12-09T19:00:00+00:00",
-    "summary": "Anthropic is also releasing a curated page of public artifacts."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-    "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-09",
-    "timestamp": "2026-12-09T17:50:19+00:00",
-    "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI"
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-    "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-    "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-09",
-    "timestamp": "2026-12-09T17:47:47+00:00",
-    "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut."
   },
   {
     "id": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
@@ -483,15 +501,6 @@
     "source": "Hugging Face",
     "date": "2026-11-27",
     "timestamp": "2026-11-27T00:00:00+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-    "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "source": "Hugging Face",
-    "date": "2026-11-26",
-    "timestamp": "2026-11-26T11:37:17+00:00",
     "summary": ""
   }
 ]
