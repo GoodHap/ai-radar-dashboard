@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T20:41:09.280196+00:00",
+  "last_updated": "2026-12-12T10:57:08.937355+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -59,15 +59,15 @@
       "trend": "flat"
     },
     {
-      "name": "flung-8b",
-      "company": "black-forest-labs",
+      "name": "MiniCPM5-15B-A2.5B",
+      "company": "openbmb",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
     },
     {
-      "name": "MiniCPM5-15B-A2.5B",
-      "company": "openbmb",
+      "name": "flung-8b",
+      "company": "black-forest-labs",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
@@ -80,8 +80,8 @@
       "trend": "flat"
     },
     {
-      "name": "cellgemma-e4b",
-      "company": "google",
+      "name": "Bilge-9B-base",
+      "company": "BILGEM-AI",
       "type": "Open Source",
       "score": 81.5,
       "trend": "flat"
@@ -94,8 +94,8 @@
       "trend": "flat"
     },
     {
-      "name": "Bilge-9B-base",
-      "company": "BILGEM-AI",
+      "name": "cellgemma-e4b",
+      "company": "google",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"

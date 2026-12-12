@@ -1,5 +1,23 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-12",
+    "timestamp": "2026-12-12T00:11:21+00:00",
+    "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-11",
+    "timestamp": "2026-12-11T20:57:05+00:00",
+    "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
+  },
+  {
     "id": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
     "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
     "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
@@ -24,7 +42,7 @@
     "source": "TechCrunch AI",
     "date": "2026-12-11",
     "timestamp": "2026-12-11T15:59:27+00:00",
-    "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
+    "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
   },
   {
     "id": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
@@ -279,24 +297,6 @@
     "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
   },
   {
-    "id": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-    "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-09",
-    "timestamp": "2026-12-09T21:17:22+00:00",
-    "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-    "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-    "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-09",
-    "timestamp": "2026-12-09T20:53:13+00:00",
-    "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters."
-  },
-  {
     "id": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
     "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
     "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
@@ -492,15 +492,6 @@
     "source": "Hugging Face",
     "date": "2026-11-28",
     "timestamp": "2026-11-28T00:00:00+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/video-trainium3",
-    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "link": "https://huggingface.co/blog/video-trainium3",
-    "source": "Hugging Face",
-    "date": "2026-11-27",
-    "timestamp": "2026-11-27T00:00:00+00:00",
     "summary": ""
   }
 ]
