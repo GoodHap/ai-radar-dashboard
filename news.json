@@ -1,5 +1,32 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-12",
+    "timestamp": "2026-12-12T20:50:56+00:00",
+    "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-12",
+    "timestamp": "2026-12-12T18:00:00+00:00",
+    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A"
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-12",
+    "timestamp": "2026-12-12T17:27:55+00:00",
+    "summary": "OpenAI reportedly missed most of its revenue targets in November."
+  },
+  {
     "id": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
     "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
     "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
@@ -270,33 +297,6 @@
     "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O"
   },
   {
-    "id": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-    "title": "Former product chief at X launches trust infrastructure startup called Foil",
-    "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-09",
-    "timestamp": "2026-12-09T22:26:39+00:00",
-    "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-    "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-09",
-    "timestamp": "2026-12-09T22:19:32+00:00",
-    "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-    "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-    "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-09",
-    "timestamp": "2026-12-09T21:48:56+00:00",
-    "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
-  },
-  {
     "id": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
     "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
     "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
@@ -483,15 +483,6 @@
     "source": "Hugging Face",
     "date": "2026-11-30",
     "timestamp": "2026-11-30T11:16:32+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/agent-evals-on-the-hub",
-    "title": "Evaluating agents entirely on the Hub",
-    "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
-    "source": "Hugging Face",
-    "date": "2026-11-28",
-    "timestamp": "2026-11-28T00:00:00+00:00",
     "summary": ""
   }
 ]

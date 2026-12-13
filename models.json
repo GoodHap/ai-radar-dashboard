@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T10:57:08.937355+00:00",
+  "last_updated": "2026-12-13T02:43:49.560893+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -66,8 +66,8 @@
       "trend": "flat"
     },
     {
-      "name": "flung-8b",
-      "company": "black-forest-labs",
+      "name": "Bilge-9B-base",
+      "company": "BILGEM-AI",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
@@ -80,22 +80,22 @@
       "trend": "flat"
     },
     {
-      "name": "Bilge-9B-base",
-      "company": "BILGEM-AI",
+      "name": "Nanbeige4.3-3B-GGUF",
+      "company": "Nanbeige",
       "type": "Open Source",
       "score": 81.5,
       "trend": "flat"
     },
     {
-      "name": "Nanbeige4.3-3B-GGUF",
-      "company": "Nanbeige",
+      "name": "flung-8b",
+      "company": "black-forest-labs",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"
     },
     {
-      "name": "cellgemma-e4b",
-      "company": "google",
+      "name": "Qwen4-35B-A3B-LookAtMyQuant-14.7GB",
+      "company": "shinmegamiboson",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
