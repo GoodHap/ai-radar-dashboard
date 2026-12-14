@@ -1,5 +1,23 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T21:51:05+00:00",
+    "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "title": "Claude users’ biggest request is AI safety",
+    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T19:33:17+00:00",
+    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+  },
+  {
     "id": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
     "title": "There’s more to the AI viking slop that’s circulating the internet",
     "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
@@ -232,24 +250,6 @@
     "date": "2026-12-10",
     "timestamp": "2026-12-10T15:05:52+00:00",
     "summary": ""
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-    "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-10",
-    "timestamp": "2026-12-10T14:58:02+00:00",
-    "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-    "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-10",
-    "timestamp": "2026-12-10T13:00:00+00:00",
-    "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises."
   },
   {
     "id": "https://huggingface.co/blog/qvac/transcribepsy2",
