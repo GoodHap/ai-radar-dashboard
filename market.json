@@ -2,18 +2,25 @@
   "global_market_size": "$412B",
   "funding_events": [
     {
+      "date": "2026-12-14",
+      "company": "Perplexity",
+      "amount": "$35B",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Kara",
+      "amount": "$8.2M",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+    },
+    {
       "date": "2026-12-11",
       "company": "SpaceX-inspired",
       "amount": "$320M",
       "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
       "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
-    },
-    {
-      "date": "2026-12-10",
-      "company": "Sunflower’s",
-      "amount": "$4.2 MILLION",
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
     }
   ]
 }
