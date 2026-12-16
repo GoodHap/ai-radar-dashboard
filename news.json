@@ -1,12 +1,120 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "title": "State AGs say they don’t need new laws to rein in frontier AI",
+    "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T20:48:54+00:00",
+    "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new "
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T20:40:00+00:00",
+    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "title": "Muse arrives on Meta AI glasses in the US",
+    "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T20:38:07+00:00",
+    "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+    "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T19:13:34+00:00",
+    "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+    "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T18:00:00+00:00",
+    "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+    "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T17:39:53+00:00",
+    "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "source": "Google AI",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T16:00:00+00:00",
+    "summary": "Gemini Titanium logo on a metallic blue background"
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+    "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+    "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T15:54:58+00:00",
+    "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+    "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+    "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T15:34:04+00:00",
+    "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+    "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T14:00:00+00:00",
+    "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images."
+  },
+  {
+    "id": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "title": "Hugging Face Memo Series",
+    "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "source": "Hugging Face",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T12:20:44+00:00",
+    "summary": ""
+  },
+  {
     "id": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
     "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
     "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
     "source": "TechCrunch AI",
     "date": "2026-12-16",
     "timestamp": "2026-12-16T03:42:00+00:00",
-    "summary": "Muse app will be available only on iOS in India at launch"
+    "summary": "The Muse app will be available only on iOS in India at launch."
+  },
+  {
+    "id": "https://huggingface.co/blog/tokenizers-v1-release",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "link": "https://huggingface.co/blog/tokenizers-v1-release",
+    "source": "Hugging Face",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T00:00:00+00:00",
+    "summary": ""
   },
   {
     "id": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
@@ -162,24 +270,6 @@
     "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you."
   },
   {
-    "id": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-    "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-    "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T12:00:00+00:00",
-    "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-    "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T00:46:47+00:00",
-    "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
-  },
-  {
     "id": "https://huggingface.co/blog/diffusersjs",
     "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
     "link": "https://huggingface.co/blog/diffusersjs",
@@ -196,69 +286,6 @@
     "date": "2026-12-15",
     "timestamp": "2026-12-15T00:00:00+00:00",
     "summary": ""
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-    "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-14",
-    "timestamp": "2026-12-14T20:41:52+00:00",
-    "summary": "Perplexity's pivot to enterprise AI is working."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-    "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-14",
-    "timestamp": "2026-12-14T19:38:11+00:00",
-    "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-    "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-14",
-    "timestamp": "2026-12-14T19:32:28+00:00",
-    "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-    "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-14",
-    "timestamp": "2026-12-14T17:00:00+00:00",
-    "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-    "title": "Google’s new Gemini agent takes on Muse and Instinct",
-    "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-14",
-    "timestamp": "2026-12-14T17:00:00+00:00",
-    "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-    "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-13",
-    "timestamp": "2026-12-13T21:51:05+00:00",
-    "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "title": "Claude users’ biggest request is AI safety",
-    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-13",
-    "timestamp": "2026-12-13T19:33:17+00:00",
-    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
   },
   {
     "id": "https://huggingface.co/blog/training-swarms-part-2",
@@ -396,15 +423,6 @@
     "summary": ""
   },
   {
-    "id": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-    "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-    "source": "Google AI",
-    "date": "2026-12-08",
-    "timestamp": "2026-12-08T17:00:00+00:00",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\" />Review your 2026 results with Ask Advisor in Google Analytics."
-  },
-  {
     "id": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
     "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
     "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
@@ -412,6 +430,15 @@
     "date": "2026-12-08",
     "timestamp": "2026-12-08T17:00:00+00:00",
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\" />Create and edit images in Google Search with Nano Banana 3. Enjoy p"
+  },
+  {
+    "id": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "source": "Google AI",
+    "date": "2026-12-08",
+    "timestamp": "2026-12-08T17:00:00+00:00",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\" />Review your 2026 results with Ask Advisor in Google Analytics."
   },
   {
     "id": "https://huggingface.co/blog/ssh-post-quantum",

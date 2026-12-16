@@ -2,6 +2,34 @@
   "global_market_size": "$412B",
   "funding_events": [
     {
+      "date": "2026-12-16",
+      "company": "Cyera,",
+      "amount": "$1B",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Google",
+      "amount": "$1B",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Ramp’s",
+      "amount": "$3B",
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Meta",
+      "amount": "$18B",
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
+    },
+    {
       "date": "2026-12-15",
       "company": "Goodfire,",
       "amount": "$200M",
@@ -14,20 +42,6 @@
       "amount": "$15M",
       "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
       "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
-    },
-    {
-      "date": "2026-12-14",
-      "company": "Perplexity",
-      "amount": "$35B",
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
-    },
-    {
-      "date": "2026-12-14",
-      "company": "Kara",
-      "amount": "$8.2M",
-      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
     }
   ]
 }
