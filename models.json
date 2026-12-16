@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T01:00:01.362179+00:00",
+  "last_updated": "2026-12-16T12:17:33.161393+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -52,8 +52,8 @@
       "trend": "up"
     },
     {
-      "name": "Ergo",
-      "company": "Amazon-FMR",
+      "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "company": "AtomicChat",
       "type": "Open Source",
       "score": 83.5,
       "trend": "flat"
@@ -66,22 +66,22 @@
       "trend": "flat"
     },
     {
-      "name": "Nanbeige4.3-3B-GGUF",
-      "company": "Nanbeige",
+      "name": "Ergo",
+      "company": "Amazon-FMR",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
     },
     {
-      "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "company": "AtomicChat",
+      "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "company": "banyohavlusu23",
       "type": "Open Source",
       "score": 82.0,
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-abliterated-GGUF",
-      "company": "orcarouter",
+      "name": "Nanbeige4.3-3B-GGUF",
+      "company": "Nanbeige",
       "type": "Open Source",
       "score": 81.5,
       "trend": "flat"
@@ -94,8 +94,8 @@
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-      "company": "banyohavlusu23",
+      "name": "Qwen4-35B-A3B-abliterated-GGUF",
+      "company": "orcarouter",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
