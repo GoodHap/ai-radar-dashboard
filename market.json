@@ -2,6 +2,20 @@
   "global_market_size": "$412B",
   "funding_events": [
     {
+      "date": "2026-12-15",
+      "company": "Goodfire,",
+      "amount": "$200M",
+      "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+    },
+    {
+      "date": "2026-12-15",
+      "company": "Freebuff",
+      "amount": "$15M",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+    },
+    {
       "date": "2026-12-14",
       "company": "Perplexity",
       "amount": "$35B",
@@ -14,13 +28,6 @@
       "amount": "$8.2M",
       "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
       "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
-    },
-    {
-      "date": "2026-12-11",
-      "company": "SpaceX-inspired",
-      "amount": "$320M",
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
     }
   ]
 }
