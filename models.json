@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T02:11:04.345150+00:00",
+  "last_updated": "2026-12-17T09:34:05.035909+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -52,8 +52,8 @@
       "trend": "up"
     },
     {
-      "name": "Qwen4-35B-A3B-Strata",
-      "company": "strata-engine",
+      "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "company": "banyohavlusu23",
       "type": "Open Source",
       "score": 83.5,
       "trend": "flat"
@@ -66,8 +66,8 @@
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-      "company": "banyohavlusu23",
+      "name": "Qwen4-35B-A3B-Strata",
+      "company": "strata-engine",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
@@ -94,8 +94,8 @@
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-abliterated-GGUF",
-      "company": "orcarouter",
+      "name": "ZAYA1.5-8B-Diffusion",
+      "company": "Zyphra",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
