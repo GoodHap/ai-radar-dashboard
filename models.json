@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T09:34:05.035909+00:00",
+  "last_updated": "2026-12-17T16:25:40.716801+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -31,22 +31,22 @@
       "trend": "up"
     },
     {
-      "name": "Nanbeige4.3-3B",
-      "company": "Nanbeige",
+      "name": "loyal-6gb",
+      "company": "LoyalAI",
       "type": "Open Source",
       "score": 85.0,
       "trend": "up"
     },
     {
-      "name": "Bilge-9B-base",
-      "company": "BILGEM-AI",
+      "name": "Nanbeige4.3-3B",
+      "company": "Nanbeige",
       "type": "Open Source",
       "score": 84.5,
       "trend": "up"
     },
     {
-      "name": "loyal-6gb",
-      "company": "LoyalAI",
+      "name": "Bilge-9B-base",
+      "company": "BILGEM-AI",
       "type": "Open Source",
       "score": 84.0,
       "trend": "up"
@@ -80,15 +80,15 @@
       "trend": "flat"
     },
     {
-      "name": "Ergo",
-      "company": "Amazon-FMR",
+      "name": "Gemma-4-31B-Persona-Voice-GGUF",
+      "company": "ego-ai",
       "type": "Open Source",
       "score": 81.5,
       "trend": "flat"
     },
     {
-      "name": "Gemma-4-31B-Persona-Voice-GGUF",
-      "company": "ego-ai",
+      "name": "Ergo",
+      "company": "Amazon-FMR",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"

@@ -1,5 +1,32 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+    "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+    "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T15:21:16+00:00",
+    "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+    "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T14:30:22+00:00",
+    "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging "
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "title": "What artists taught us about creative tools in 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "source": "Google AI",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T14:00:00+00:00",
+    "summary": "Scrolling collage of various artistic works"
+  },
+  {
     "id": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
     "title": "How Higgsfield built a fast-growing business around AI video",
     "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
@@ -25,6 +52,15 @@
     "date": "2026-12-17",
     "timestamp": "2026-12-17T00:21:58+00:00",
     "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability"
+  },
+  {
+    "id": "https://huggingface.co/blog/smolswarm",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "link": "https://huggingface.co/blog/smolswarm",
+    "source": "Hugging Face",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T00:00:00+00:00",
+    "summary": ""
   },
   {
     "id": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
@@ -187,24 +223,6 @@
     "date": "2026-12-15",
     "timestamp": "2026-12-15T20:49:47+00:00",
     "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-    "title": "Will a cuter robot get physical AI into homes faster?",
-    "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T20:28:45+00:00",
-    "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-    "title": "AI agents are running into a busywork problem",
-    "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T19:48:51+00:00",
-    "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done."
   },
   {
     "id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
@@ -502,14 +520,5 @@
     "date": "2026-12-03",
     "timestamp": "2026-12-03T14:00:00+00:00",
     "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an"
-  },
-  {
-    "id": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-    "source": "Hugging Face",
-    "date": "2026-12-02",
-    "timestamp": "2026-12-02T15:06:47+00:00",
-    "summary": ""
   }
 ]
