@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T16:25:40.716801+00:00",
+  "last_updated": "2026-12-17T21:04:36.356749+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -38,15 +38,15 @@
       "trend": "up"
     },
     {
-      "name": "Nanbeige4.3-3B",
-      "company": "Nanbeige",
+      "name": "Bilge-9B-base",
+      "company": "BILGEM-AI",
       "type": "Open Source",
       "score": 84.5,
       "trend": "up"
     },
     {
-      "name": "Bilge-9B-base",
-      "company": "BILGEM-AI",
+      "name": "Nanbeige4.3-3B",
+      "company": "Nanbeige",
       "type": "Open Source",
       "score": 84.0,
       "trend": "up"
@@ -73,15 +73,15 @@
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
-      "company": "shinmegamiboson",
+      "name": "Gemma-4-31B-Persona-Voice-GGUF",
+      "company": "ego-ai",
       "type": "Open Source",
       "score": 82.0,
       "trend": "flat"
     },
     {
-      "name": "Gemma-4-31B-Persona-Voice-GGUF",
-      "company": "ego-ai",
+      "name": "Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
+      "company": "shinmegamiboson",
       "type": "Open Source",
       "score": 81.5,
       "trend": "flat"
@@ -94,8 +94,8 @@
       "trend": "flat"
     },
     {
-      "name": "ZAYA1.5-8B-Diffusion",
-      "company": "Zyphra",
+      "name": "Qwen4-35B-A3B-NVFP4",
+      "company": "nvidia",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"

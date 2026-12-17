@@ -2,39 +2,18 @@
   "global_market_size": "$412B",
   "funding_events": [
     {
+      "date": "2026-12-17",
+      "company": "Pocket",
+      "amount": "$200 MILLION",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
+    },
+    {
       "date": "2026-12-16",
       "company": "Cyera,",
       "amount": "$1B",
       "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
       "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
-    },
-    {
-      "date": "2026-12-16",
-      "company": "Google",
-      "amount": "$1B",
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
-    },
-    {
-      "date": "2026-12-16",
-      "company": "Ramp’s",
-      "amount": "$3B",
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
-    },
-    {
-      "date": "2026-12-16",
-      "company": "Meta",
-      "amount": "$18B",
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
-    },
-    {
-      "date": "2026-12-15",
-      "company": "Goodfire,",
-      "amount": "$200M",
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
     }
   ]
 }

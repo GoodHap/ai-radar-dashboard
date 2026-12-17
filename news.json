@@ -1,5 +1,131 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+    "title": "Mercor acknowledges customers paused projects after security incident",
+    "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T20:58:38+00:00",
+    "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T20:52:29+00:00",
+    "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T19:55:41+00:00",
+    "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+    "title": "Small pipes could be a big business—if Autofac can automate it",
+    "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T19:30:32+00:00",
+    "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs d"
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "source": "Hugging Face",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T19:24:18+00:00",
+    "summary": ""
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+    "title": "Mistral takes aim at China’s open AI dominance with two new models",
+    "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T18:29:37+00:00",
+    "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+    "title": "Lovable now lets you vibe-code native iOS and Android apps",
+    "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T18:09:35+00:00",
+    "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+    "title": "Meta’s Muse wants to be the voice of your app",
+    "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T18:00:31+00:00",
+    "summary": "The same model powering Muse's voice interactions is now available to developers."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+    "title": "Claude will now let you trigger tasks and write emails by voice",
+    "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T18:00:08+00:00",
+    "summary": "Claude can also now live translate a conversation with another person"
+  },
+  {
+    "id": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "source": "Hugging Face",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T17:52:43+00:00",
+    "summary": ""
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+    "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T17:42:57+00:00",
+    "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "source": "Google AI",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T17:00:00+00:00",
+    "summary": "EmbeddingGemma for Biomedicine"
+  },
+  {
+    "id": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "source": "Google AI",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T17:00:00+00:00",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp\" />The new Google Finance app is now on iOS. Track portfo"
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+    "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+    "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T17:00:00+00:00",
+    "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
+  },
+  {
     "id": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
     "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
     "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
@@ -52,6 +178,15 @@
     "date": "2026-12-17",
     "timestamp": "2026-12-17T00:21:58+00:00",
     "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability"
+  },
+  {
+    "id": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "source": "Hugging Face",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T00:00:00+00:00",
+    "summary": ""
   },
   {
     "id": "https://huggingface.co/blog/smolswarm",
@@ -108,24 +243,6 @@
     "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
   },
   {
-    "id": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-    "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16",
-    "timestamp": "2026-12-16T18:00:00+00:00",
-    "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-    "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16",
-    "timestamp": "2026-12-16T17:39:53+00:00",
-    "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
-  },
-  {
     "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "title": "Advancing frontier cyber defense with Gemini Titanium",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -133,33 +250,6 @@
     "date": "2026-12-16",
     "timestamp": "2026-12-16T16:00:00+00:00",
     "summary": "Gemini Titanium logo on a metallic blue background"
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-    "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-    "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16",
-    "timestamp": "2026-12-16T15:54:58+00:00",
-    "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-    "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-    "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16",
-    "timestamp": "2026-12-16T15:34:04+00:00",
-    "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-    "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16",
-    "timestamp": "2026-12-16T14:00:00+00:00",
-    "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images."
   },
   {
     "id": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
@@ -171,15 +261,6 @@
     "summary": ""
   },
   {
-    "id": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-    "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16",
-    "timestamp": "2026-12-16T03:42:00+00:00",
-    "summary": "The Muse app will be available only on iOS in India at launch."
-  },
-  {
     "id": "https://huggingface.co/blog/tokenizers-v1-release",
     "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
     "link": "https://huggingface.co/blog/tokenizers-v1-release",
@@ -187,42 +268,6 @@
     "date": "2026-12-16",
     "timestamp": "2026-12-16T00:00:00+00:00",
     "summary": ""
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-    "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T23:48:41+00:00",
-    "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-    "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T23:35:00+00:00",
-    "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-    "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T21:34:10+00:00",
-    "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-    "title": "A new kind of cyberattack is targeting coding agents",
-    "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T20:49:47+00:00",
-    "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
   },
   {
     "id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
@@ -358,15 +403,6 @@
     "date": "2026-12-10",
     "timestamp": "2026-12-10T16:00:00+00:00",
     "summary": "A barn in a grass field"
-  },
-  {
-    "id": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-    "title": "Training the next Olmo with Google Cloud TPUs",
-    "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-    "source": "Hugging Face",
-    "date": "2026-12-10",
-    "timestamp": "2026-12-10T15:05:52+00:00",
-    "summary": ""
   },
   {
     "id": "https://huggingface.co/blog/qvac/transcribepsy2",
