@@ -1,12 +1,39 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+    "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T01:09:22+00:00",
+    "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T00:21:58+00:00",
+    "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability"
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "title": "Google launches Titanium, its first dedicated frontier cyber model",
+    "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T22:01:11+00:00",
+    "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
+  },
+  {
     "id": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
     "title": "State AGs say they don’t need new laws to rein in frontier AI",
     "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
     "source": "TechCrunch AI",
     "date": "2026-12-16",
     "timestamp": "2026-12-16T20:48:54+00:00",
-    "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new "
+    "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new"
   },
   {
     "id": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
@@ -241,33 +268,6 @@
     "date": "2026-12-15",
     "timestamp": "2026-12-15T14:00:00+00:00",
     "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G"
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-    "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T14:00:00+00:00",
-    "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-    "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T12:41:58+00:00",
-    "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-    "title": "Claude now lets you create widgets on iOS and Android",
-    "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T12:24:20+00:00",
-    "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you."
   },
   {
     "id": "https://huggingface.co/blog/diffusersjs",
@@ -510,15 +510,6 @@
     "source": "Hugging Face",
     "date": "2026-12-02",
     "timestamp": "2026-12-02T15:06:47+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/voice-code-bench",
-    "title": "Voice Code Bench joins the Open ASR Leaderboard",
-    "link": "https://huggingface.co/blog/voice-code-bench",
-    "source": "Hugging Face",
-    "date": "2026-12-02",
-    "timestamp": "2026-12-02T00:00:00+00:00",
     "summary": ""
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T21:38:06.196402+00:00",
+  "last_updated": "2026-12-17T02:11:04.345150+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -45,36 +45,36 @@
       "trend": "up"
     },
     {
-      "name": "Qwen4-35B-A3B-Strata",
-      "company": "strata-engine",
+      "name": "loyal-6gb",
+      "company": "LoyalAI",
       "type": "Open Source",
       "score": 84.0,
       "trend": "up"
     },
     {
-      "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "company": "AtomicChat",
+      "name": "Qwen4-35B-A3B-Strata",
+      "company": "strata-engine",
       "type": "Open Source",
       "score": 83.5,
       "trend": "flat"
     },
     {
-      "name": "loyal-6gb",
-      "company": "LoyalAI",
+      "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "company": "AtomicChat",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
-      "company": "shinmegamiboson",
+      "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "company": "banyohavlusu23",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-      "company": "banyohavlusu23",
+      "name": "Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
+      "company": "shinmegamiboson",
       "type": "Open Source",
       "score": 82.0,
       "trend": "flat"
