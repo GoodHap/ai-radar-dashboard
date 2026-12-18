@@ -1,5 +1,23 @@
 [
   {
+    "id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "source": "Hugging Face",
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T05:00:13+00:00",
+    "summary": ""
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T01:32:25+00:00",
+    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming."
+  },
+  {
     "id": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
     "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
     "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
@@ -7,15 +25,6 @@
     "date": "2026-12-18",
     "timestamp": "2026-12-18T01:02:00+00:00",
     "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
-  },
-  {
-    "id": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-    "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-    "source": "Hugging Face",
-    "date": "2026-12-17",
-    "timestamp": "2026-12-17T22:51:03+00:00",
-    "summary": ""
   },
   {
     "id": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
@@ -145,7 +154,7 @@
   },
   {
     "id": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-    "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+    "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
     "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
     "source": "TechCrunch AI",
     "date": "2026-12-17",
@@ -241,15 +250,6 @@
     "date": "2026-12-16",
     "timestamp": "2026-12-16T20:48:54+00:00",
     "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new"
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-    "title": "The unfolding Jensen Huang scandal: a timeline",
-    "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16",
-    "timestamp": "2026-12-16T20:40:00+00:00",
-    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
   },
   {
     "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",

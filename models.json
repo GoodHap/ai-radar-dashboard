@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T01:21:21.115142+00:00",
+  "last_updated": "2026-12-18T07:59:30.640885+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -66,15 +66,15 @@
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-Strata",
-      "company": "strata-engine",
+      "name": "Gemma-4-31B-Persona-Voice-GGUF",
+      "company": "ego-ai",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
     },
     {
-      "name": "Gemma-4-31B-Persona-Voice-GGUF",
-      "company": "ego-ai",
+      "name": "Qwen4-35B-A3B-Strata",
+      "company": "strata-engine",
       "type": "Open Source",
       "score": 82.0,
       "trend": "flat"
@@ -87,15 +87,15 @@
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
-      "company": "shinmegamiboson",
+      "name": "Qwen4-35B-A3B-NVFP4",
+      "company": "nvidia",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-NVFP4",
-      "company": "nvidia",
+      "name": "sabi-noema-1.5",
+      "company": "sabicap",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
