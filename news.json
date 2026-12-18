@@ -10,7 +10,7 @@
   },
   {
     "id": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
     "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
     "source": "TechCrunch AI",
     "date": "2026-12-18",
@@ -25,6 +25,15 @@
     "date": "2026-12-18",
     "timestamp": "2026-12-18T01:02:00+00:00",
     "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
+  },
+  {
+    "id": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "source": "Hugging Face",
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T00:00:00+00:00",
+    "summary": ""
   },
   {
     "id": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
@@ -547,14 +556,5 @@
     "date": "2026-12-03",
     "timestamp": "2026-12-03T17:00:00+00:00",
     "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates"
-  },
-  {
-    "id": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-    "title": "3 Gemini holiday trends — and prompts to try",
-    "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-    "source": "Google AI",
-    "date": "2026-12-03",
-    "timestamp": "2026-12-03T14:00:00+00:00",
-    "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an"
   }
 ]
