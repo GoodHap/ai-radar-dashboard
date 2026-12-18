@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T14:55:51.662027+00:00",
+  "last_updated": "2026-12-18T19:38:48.109197+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -59,22 +59,22 @@
       "trend": "flat"
     },
     {
-      "name": "Bilge-9B-base",
-      "company": "BILGEM-AI",
+      "name": "Gemma-4-31B-Persona-Voice-GGUF",
+      "company": "ego-ai",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
     },
     {
-      "name": "Gemma-4-31B-Persona-Voice-GGUF",
-      "company": "ego-ai",
+      "name": "Qwen4-35B-A3B-Strata",
+      "company": "strata-engine",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-Strata",
-      "company": "strata-engine",
+      "name": "Bilge-9B-base",
+      "company": "BILGEM-AI",
       "type": "Open Source",
       "score": 82.0,
       "trend": "flat"

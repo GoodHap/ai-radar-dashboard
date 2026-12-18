@@ -1,5 +1,14 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T16:00:00+00:00",
+    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
+  },
+  {
     "id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
     "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
     "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -15,7 +24,7 @@
     "source": "TechCrunch AI",
     "date": "2026-12-18",
     "timestamp": "2026-12-18T01:32:25+00:00",
-    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming."
+    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
   },
   {
     "id": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
@@ -42,7 +51,7 @@
     "source": "TechCrunch AI",
     "date": "2026-12-17",
     "timestamp": "2026-12-17T22:16:36+00:00",
-    "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+    "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
   },
   {
     "id": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
@@ -60,7 +69,7 @@
     "source": "TechCrunch AI",
     "date": "2026-12-17",
     "timestamp": "2026-12-17T20:52:29+00:00",
-    "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
+    "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
   },
   {
     "id": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
@@ -69,7 +78,7 @@
     "source": "TechCrunch AI",
     "date": "2026-12-17",
     "timestamp": "2026-12-17T19:55:41+00:00",
-    "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+    "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
   },
   {
     "id": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
@@ -250,15 +259,6 @@
     "date": "2026-12-16",
     "timestamp": "2026-12-16T22:01:11+00:00",
     "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-    "title": "State AGs say they don’t need new laws to rein in frontier AI",
-    "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16",
-    "timestamp": "2026-12-16T20:48:54+00:00",
-    "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new"
   },
   {
     "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -538,23 +538,5 @@
     "date": "2026-12-04",
     "timestamp": "2026-12-04T00:00:00+00:00",
     "summary": ""
-  },
-  {
-    "id": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-    "title": "Introducing mid-conversation instructions in the Gemini API",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-    "source": "Google AI",
-    "date": "2026-12-03",
-    "timestamp": "2026-12-03T18:00:00+00:00",
-    "summary": "Mid-conversation instruction and tool changes preview"
-  },
-  {
-    "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-    "title": "The latest AI news we announced in November 2026",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-    "source": "Google AI",
-    "date": "2026-12-03",
-    "timestamp": "2026-12-03T17:00:00+00:00",
-    "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates"
   }
 ]
