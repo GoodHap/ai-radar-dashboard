@@ -1,5 +1,32 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T01:02:00+00:00",
+    "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
+  },
+  {
+    "id": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "source": "Hugging Face",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T22:51:03+00:00",
+    "summary": ""
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T22:16:36+00:00",
+    "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+  },
+  {
     "id": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
     "title": "Mercor acknowledges customers paused projects after security incident",
     "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
@@ -225,24 +252,6 @@
     "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
   },
   {
-    "id": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-    "title": "Muse arrives on Meta AI glasses in the US",
-    "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16",
-    "timestamp": "2026-12-16T20:38:07+00:00",
-    "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-    "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16",
-    "timestamp": "2026-12-16T19:13:34+00:00",
-    "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
-  },
-  {
     "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "title": "Advancing frontier cyber defense with Gemini Titanium",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -267,15 +276,6 @@
     "source": "Hugging Face",
     "date": "2026-12-16",
     "timestamp": "2026-12-16T00:00:00+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-    "source": "Hugging Face",
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T18:00:53+00:00",
     "summary": ""
   },
   {

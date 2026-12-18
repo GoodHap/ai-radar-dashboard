@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T21:04:36.356749+00:00",
+  "last_updated": "2026-12-18T01:21:21.115142+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -45,15 +45,15 @@
       "trend": "up"
     },
     {
-      "name": "Nanbeige4.3-3B",
-      "company": "Nanbeige",
+      "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "company": "banyohavlusu23",
       "type": "Open Source",
       "score": 84.0,
       "trend": "up"
     },
     {
-      "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-      "company": "banyohavlusu23",
+      "name": "Nanbeige4.3-3B",
+      "company": "Nanbeige",
       "type": "Open Source",
       "score": 83.5,
       "trend": "flat"
@@ -80,15 +80,15 @@
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
-      "company": "shinmegamiboson",
+      "name": "Ergo",
+      "company": "Amazon-FMR",
       "type": "Open Source",
       "score": 81.5,
       "trend": "flat"
     },
     {
-      "name": "Ergo",
-      "company": "Amazon-FMR",
+      "name": "Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
+      "company": "shinmegamiboson",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"
