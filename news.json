@@ -1,5 +1,32 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T22:19:44+00:00",
+    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T20:48:26+00:00",
+    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode"
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "source": "Google AI",
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T16:00:00+00:00",
+    "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+  },
+  {
     "id": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
     "title": "OpenAI adds live video chat to ChatGPT",
     "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
@@ -82,12 +109,12 @@
   },
   {
     "id": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-    "title": "Small pipes could be a big business—if Autofac can automate it",
+    "title": "Small pipes could be a big business — if Autofac can automate it",
     "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
     "source": "TechCrunch AI",
     "date": "2026-12-17",
     "timestamp": "2026-12-17T19:30:32+00:00",
-    "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs d"
+    "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs "
   },
   {
     "id": "https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -100,7 +127,7 @@
   },
   {
     "id": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-    "title": "Mistral takes aim at China’s open AI dominance with two new models",
+    "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
     "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
     "source": "TechCrunch AI",
     "date": "2026-12-17",
@@ -225,15 +252,6 @@
     "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
   },
   {
-    "id": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17",
-    "timestamp": "2026-12-17T00:21:58+00:00",
-    "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability"
-  },
-  {
     "id": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
     "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
     "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
@@ -250,15 +268,6 @@
     "date": "2026-12-17",
     "timestamp": "2026-12-17T00:00:00+00:00",
     "summary": ""
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-    "title": "Google launches Titanium, its first dedicated frontier cyber model",
-    "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16",
-    "timestamp": "2026-12-16T22:01:11+00:00",
-    "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
   },
   {
     "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",

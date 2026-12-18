@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T19:38:48.109197+00:00",
+  "last_updated": "2026-12-18T23:30:44.671011+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -94,8 +94,8 @@
       "trend": "flat"
     },
     {
-      "name": "Ergo",
-      "company": "Amazon-FMR",
+      "name": "Relic-Y2K-20B-Chat",
+      "company": "GeneralReasoning",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
