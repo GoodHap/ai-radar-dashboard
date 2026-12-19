@@ -1,5 +1,14 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T23:43:27+00:00",
+    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+  },
+  {
     "id": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
     "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
     "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
@@ -159,7 +168,7 @@
     "source": "TechCrunch AI",
     "date": "2026-12-17",
     "timestamp": "2026-12-17T18:00:08+00:00",
-    "summary": "Claude can also now live translate a conversation with another person"
+    "summary": "Claude can also now live translate a conversation with another person."
   },
   {
     "id": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
@@ -241,15 +250,6 @@
     "date": "2026-12-17",
     "timestamp": "2026-12-17T04:53:24+00:00",
     "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-    "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17",
-    "timestamp": "2026-12-17T01:09:22+00:00",
-    "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
   },
   {
     "id": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
@@ -537,15 +537,6 @@
     "source": "Hugging Face",
     "date": "2026-12-07",
     "timestamp": "2026-12-07T00:00:00+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/qwen4",
-    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-    "link": "https://huggingface.co/blog/qwen4",
-    "source": "Hugging Face",
-    "date": "2026-12-04",
-    "timestamp": "2026-12-04T00:00:00+00:00",
     "summary": ""
   }
 ]
