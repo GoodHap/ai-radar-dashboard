@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T15:47:05.047186+00:00",
+  "last_updated": "2026-12-19T19:42:18.408159+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -59,15 +59,15 @@
       "trend": "flat"
     },
     {
-      "name": "Nanbeige4.3-3B",
-      "company": "Nanbeige",
+      "name": "Relic-Y2K-20B-Chat",
+      "company": "GeneralReasoning",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
     },
     {
-      "name": "Relic-Y2K-20B-Chat",
-      "company": "GeneralReasoning",
+      "name": "Nanbeige4.3-3B",
+      "company": "Nanbeige",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
@@ -87,15 +87,15 @@
       "trend": "flat"
     },
     {
-      "name": "sabi-noema-1.5",
-      "company": "sabicap",
+      "name": "SmolSwarm-9B",
+      "company": "HuggingFaceSwarms",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"
     },
     {
-      "name": "SmolSwarm-9B",
-      "company": "HuggingFaceSwarms",
+      "name": "sabi-noema-1.5",
+      "company": "sabicap",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
