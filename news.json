@@ -1,5 +1,23 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-19",
+    "timestamp": "2026-12-19T20:43:28+00:00",
+    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-19",
+    "timestamp": "2026-12-19T20:05:57+00:00",
+    "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
+  },
+  {
     "id": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
     "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
     "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -225,15 +243,6 @@
     "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
   },
   {
-    "id": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-    "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-    "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17",
-    "timestamp": "2026-12-17T14:30:22+00:00",
-    "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging "
-  },
-  {
     "id": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
     "title": "What artists taught us about creative tools in 2026",
     "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
@@ -241,15 +250,6 @@
     "date": "2026-12-17",
     "timestamp": "2026-12-17T14:00:00+00:00",
     "summary": "Scrolling collage of various artistic works"
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-    "title": "How Higgsfield built a fast-growing business around AI video",
-    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17",
-    "timestamp": "2026-12-17T04:53:24+00:00",
-    "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
   },
   {
     "id": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
