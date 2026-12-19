@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T10:36:50.652746+00:00",
+  "last_updated": "2026-12-19T15:47:05.047186+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -52,50 +52,50 @@
       "trend": "up"
     },
     {
+      "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+      "company": "nvidia",
+      "type": "Open Source",
+      "score": 83.5,
+      "trend": "flat"
+    },
+    {
       "name": "Nanbeige4.3-3B",
       "company": "Nanbeige",
       "type": "Open Source",
-      "score": 83.5,
+      "score": 83.0,
       "trend": "flat"
     },
     {
       "name": "Relic-Y2K-20B-Chat",
       "company": "GeneralReasoning",
       "type": "Open Source",
-      "score": 83.0,
+      "score": 82.5,
       "trend": "flat"
     },
     {
       "name": "Qwen4-35B-A3B-Strata",
       "company": "strata-engine",
       "type": "Open Source",
-      "score": 82.5,
+      "score": 82.0,
       "trend": "flat"
     },
     {
       "name": "Qwen4-35B-A3B-NVFP4",
       "company": "nvidia",
       "type": "Open Source",
-      "score": 82.0,
+      "score": 81.5,
       "trend": "flat"
     },
     {
       "name": "sabi-noema-1.5",
       "company": "sabicap",
       "type": "Open Source",
-      "score": 81.5,
-      "trend": "flat"
-    },
-    {
-      "name": "Gemma-4-31B-Persona-Voice-GGUF",
-      "company": "ego-ai",
-      "type": "Open Source",
       "score": 81.0,
       "trend": "flat"
     },
     {
-      "name": "Bilge-9B-base",
-      "company": "BILGEM-AI",
+      "name": "SmolSwarm-9B",
+      "company": "HuggingFaceSwarms",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
