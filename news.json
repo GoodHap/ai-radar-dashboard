@@ -1,5 +1,23 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-20",
+    "timestamp": "2026-12-20T21:48:42+00:00",
+    "summary": "\"If it replaces human creativity, then there's a problem.\""
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "title": "US Senate passes new chip export controls",
+    "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-20",
+    "timestamp": "2026-12-20T21:05:06+00:00",
+    "summary": "The House could take up the bill on Monday."
+  },
+  {
     "id": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
     "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
     "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
@@ -198,15 +216,6 @@
     "summary": "The same model powering Muse's voice interactions is now available to developers."
   },
   {
-    "id": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-    "title": "Claude will now let you trigger tasks and write emails by voice",
-    "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17",
-    "timestamp": "2026-12-17T18:00:08+00:00",
-    "summary": "Claude can also now live translate a conversation with another person."
-  },
-  {
     "id": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
     "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
     "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
@@ -214,15 +223,6 @@
     "date": "2026-12-17",
     "timestamp": "2026-12-17T17:52:43+00:00",
     "summary": ""
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-    "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17",
-    "timestamp": "2026-12-17T17:42:57+00:00",
-    "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
   },
   {
     "id": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
