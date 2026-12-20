@@ -1,12 +1,4 @@
 {
   "global_market_size": "$412B",
-  "funding_events": [
-    {
-      "date": "2026-12-17",
-      "company": "Pocket",
-      "amount": "$200 MILLION",
-      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
-    }
-  ]
+  "funding_events": []
 }
