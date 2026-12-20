@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T01:46:47.472673+00:00",
+  "last_updated": "2026-12-20T07:52:59.135088+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -66,36 +66,36 @@
       "trend": "flat"
     },
     {
-      "name": "Nanbeige4.3-3B",
-      "company": "Nanbeige",
-      "type": "Open Source",
-      "score": 82.5,
-      "trend": "flat"
-    },
-    {
       "name": "Qwen4-35B-A3B-NVFP4",
       "company": "nvidia",
       "type": "Open Source",
-      "score": 82.0,
+      "score": 82.5,
       "trend": "flat"
     },
     {
       "name": "Qwen4-35B-A3B-Strata",
       "company": "strata-engine",
       "type": "Open Source",
-      "score": 81.5,
+      "score": 82.0,
       "trend": "flat"
     },
     {
       "name": "SmolSwarm-9B",
       "company": "HuggingFaceSwarms",
       "type": "Open Source",
-      "score": 81.0,
+      "score": 81.5,
       "trend": "flat"
     },
     {
       "name": "sabi-noema-1.5",
       "company": "sabicap",
+      "type": "Open Source",
+      "score": 81.0,
+      "trend": "flat"
+    },
+    {
+      "name": "Nanbeige4.3-3B",
+      "company": "Nanbeige",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
