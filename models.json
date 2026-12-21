@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T05:12:09.580105+00:00",
+  "last_updated": "2026-12-21T14:52:45.357592+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -31,15 +31,15 @@
       "trend": "up"
     },
     {
-      "name": "loyal-6gb",
-      "company": "LoyalAI",
+      "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+      "company": "nvidia",
       "type": "Open Source",
       "score": 85.0,
       "trend": "up"
     },
     {
-      "name": "Nemotron-Labs-Cascade-3-30B-A3B",
-      "company": "nvidia",
+      "name": "loyal-6gb",
+      "company": "LoyalAI",
       "type": "Open Source",
       "score": 84.5,
       "trend": "up"
@@ -52,15 +52,15 @@
       "trend": "up"
     },
     {
-      "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-      "company": "banyohavlusu23",
+      "name": "Relic-Y2K-20B-Chat",
+      "company": "GeneralReasoning",
       "type": "Open Source",
       "score": 83.5,
       "trend": "flat"
     },
     {
-      "name": "Relic-Y2K-20B-Chat",
-      "company": "GeneralReasoning",
+      "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "company": "banyohavlusu23",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
@@ -87,15 +87,15 @@
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-Strata",
-      "company": "strata-engine",
+      "name": "hydra-1-flash",
+      "company": "perplexity-ai",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"
     },
     {
-      "name": "hydra-1-flash",
-      "company": "perplexity-ai",
+      "name": "Qwen4-35B-A3B-Strata",
+      "company": "strata-engine",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
