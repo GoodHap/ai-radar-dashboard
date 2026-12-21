@@ -1,16 +1,124 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+    "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21",
+    "timestamp": "2026-12-21T21:55:48+00:00",
+    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21",
+    "timestamp": "2026-12-21T21:35:40+00:00",
+    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21",
+    "timestamp": "2026-12-21T20:14:47+00:00",
+    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21",
+    "timestamp": "2026-12-21T19:30:00+00:00",
+    "summary": "Pricing will remain the same for both models."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21",
+    "timestamp": "2026-12-21T18:13:37+00:00",
+    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mecha"
+  },
+  {
+    "id": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "source": "Hugging Face",
+    "date": "2026-12-21",
+    "timestamp": "2026-12-21T18:12:39+00:00",
+    "summary": ""
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21",
+    "timestamp": "2026-12-21T18:05:35+00:00",
+    "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+    "title": "Proton takes on Google Translate with a privacy-focused translation service",
+    "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21",
+    "timestamp": "2026-12-21T17:42:29+00:00",
+    "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
+  },
+  {
+    "id": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "source": "Hugging Face",
+    "date": "2026-12-21",
+    "timestamp": "2026-12-21T17:08:49+00:00",
+    "summary": ""
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "title": "Earendil releases Pi Roam, an open source agentic operating system",
+    "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21",
+    "timestamp": "2026-12-21T17:00:00+00:00",
+    "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+    "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21",
+    "timestamp": "2026-12-21T16:42:11+00:00",
+    "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become "
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "source": "Google AI",
+    "date": "2026-12-21",
+    "timestamp": "2026-12-21T16:00:00+00:00",
+    "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects."
+  },
+  {
     "id": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
     "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
     "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
     "source": "TechCrunch AI",
     "date": "2026-12-21",
     "timestamp": "2026-12-21T14:52:36+00:00",
-    "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop."
+    "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop."
   },
   {
     "id": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
     "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
     "source": "TechCrunch AI",
     "date": "2026-12-21",
@@ -99,15 +207,6 @@
     "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
   },
   {
-    "id": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-    "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-18",
-    "timestamp": "2026-12-18T20:48:26+00:00",
-    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode"
-  },
-  {
     "id": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
     "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
     "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -117,42 +216,6 @@
     "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
   },
   {
-    "id": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "title": "OpenAI adds live video chat to ChatGPT",
-    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-18",
-    "timestamp": "2026-12-18T16:00:00+00:00",
-    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
-  },
-  {
-    "id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-    "source": "Hugging Face",
-    "date": "2026-12-18",
-    "timestamp": "2026-12-18T05:00:13+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "title": "Thinking Machines launches its real-time AI model in limited preview",
-    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-18",
-    "timestamp": "2026-12-18T01:32:25+00:00",
-    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-    "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-18",
-    "timestamp": "2026-12-18T01:02:00+00:00",
-    "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
-  },
-  {
     "id": "https://huggingface.co/blog/qwen4-harness-adapters",
     "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
     "link": "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -160,51 +223,6 @@
     "date": "2026-12-18",
     "timestamp": "2026-12-18T00:00:00+00:00",
     "summary": ""
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-    "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17",
-    "timestamp": "2026-12-17T22:16:36+00:00",
-    "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-    "title": "Mercor acknowledges customers paused projects after security incident",
-    "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17",
-    "timestamp": "2026-12-17T20:58:38+00:00",
-    "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-    "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17",
-    "timestamp": "2026-12-17T20:52:29+00:00",
-    "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-    "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17",
-    "timestamp": "2026-12-17T19:55:41+00:00",
-    "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-    "title": "Small pipes could be a big business — if Autofac can automate it",
-    "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17",
-    "timestamp": "2026-12-17T19:30:32+00:00",
-    "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs "
   },
   {
     "id": "https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -495,15 +513,6 @@
     "summary": ""
   },
   {
-    "id": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-    "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-    "source": "Google AI",
-    "date": "2026-12-08",
-    "timestamp": "2026-12-08T17:00:00+00:00",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\" />Create and edit images in Google Search with Nano Banana 3. Enjoy p"
-  },
-  {
     "id": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
     "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
     "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
@@ -511,6 +520,15 @@
     "date": "2026-12-08",
     "timestamp": "2026-12-08T17:00:00+00:00",
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\" />Review your 2026 results with Ask Advisor in Google Analytics."
+  },
+  {
+    "id": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "source": "Google AI",
+    "date": "2026-12-08",
+    "timestamp": "2026-12-08T17:00:00+00:00",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\" />Create and edit images in Google Search with Nano Banana 3. Enjoy p"
   },
   {
     "id": "https://huggingface.co/blog/ssh-post-quantum",

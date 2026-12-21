@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T14:52:45.357592+00:00",
+  "last_updated": "2026-12-21T22:28:41.378984+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -66,15 +66,15 @@
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-NVFP4",
-      "company": "nvidia",
+      "name": "SmolSwarm-9B",
+      "company": "HuggingFaceSwarms",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
     },
     {
-      "name": "SmolSwarm-9B",
-      "company": "HuggingFaceSwarms",
+      "name": "Qwen4-35B-A3B-NVFP4",
+      "company": "nvidia",
       "type": "Open Source",
       "score": 82.0,
       "trend": "flat"
@@ -94,8 +94,8 @@
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-Strata",
-      "company": "strata-engine",
+      "name": "Pack-of-Pups",
+      "company": "LoyalAI",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
