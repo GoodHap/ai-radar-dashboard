@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T11:17:43.377047+00:00",
+  "last_updated": "2026-12-22T19:06:15.205165+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -59,22 +59,22 @@
       "trend": "flat"
     },
     {
-      "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "company": "AtomicChat",
+      "name": "SmolSwarm-9B",
+      "company": "HuggingFaceSwarms",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
     },
     {
-      "name": "SmolSwarm-9B",
-      "company": "HuggingFaceSwarms",
+      "name": "Qwen4-35B-A3B-NVFP4",
+      "company": "nvidia",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-NVFP4",
-      "company": "nvidia",
+      "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "company": "AtomicChat",
       "type": "Open Source",
       "score": 82.0,
       "trend": "flat"
