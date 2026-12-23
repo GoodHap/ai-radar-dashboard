@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T15:40:45.710199+00:00",
+  "last_updated": "2026-12-23T21:12:33.028391+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -38,22 +38,22 @@
       "trend": "up"
     },
     {
-      "name": "loyal-6gb",
-      "company": "LoyalAI",
+      "name": "GLM-5.4",
+      "company": "zai-org",
       "type": "Open Source",
       "score": 84.5,
       "trend": "up"
     },
     {
-      "name": "Relic-Y2K-20B-Chat",
-      "company": "GeneralReasoning",
+      "name": "loyal-6gb",
+      "company": "LoyalAI",
       "type": "Open Source",
       "score": 84.0,
       "trend": "up"
     },
     {
-      "name": "GLM-5.4",
-      "company": "zai-org",
+      "name": "Relic-Y2K-20B-Chat",
+      "company": "GeneralReasoning",
       "type": "Open Source",
       "score": 83.5,
       "trend": "flat"
@@ -73,29 +73,29 @@
       "trend": "flat"
     },
     {
-      "name": "hydra-1-flash",
-      "company": "perplexity-ai",
+      "name": "sabi-noema-1.5",
+      "company": "sabicap",
       "type": "Open Source",
       "score": 82.0,
       "trend": "flat"
     },
     {
-      "name": "sabi-noema-1.5",
-      "company": "sabicap",
+      "name": "hydra-1-flash",
+      "company": "perplexity-ai",
       "type": "Open Source",
       "score": 81.5,
       "trend": "flat"
     },
     {
-      "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "company": "AtomicChat",
+      "name": "Pack-of-Pups",
+      "company": "LoyalAI",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"
     },
     {
-      "name": "Pack-of-Pups",
-      "company": "LoyalAI",
+      "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "company": "AtomicChat",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
