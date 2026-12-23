@@ -1,5 +1,23 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-22",
+    "timestamp": "2026-12-22T21:13:30+00:00",
+    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "title": "AI agents are asking questions about their consciousness",
+    "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-22",
+    "timestamp": "2026-12-22T20:43:51+00:00",
+    "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise."
+  },
+  {
     "id": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
     "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
@@ -24,7 +42,7 @@
     "source": "TechCrunch AI",
     "date": "2026-12-22",
     "timestamp": "2026-12-22T15:00:00+00:00",
-    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encrypt"
+    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryp"
   },
   {
     "id": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
@@ -187,24 +205,6 @@
     "date": "2026-12-20",
     "timestamp": "2026-12-20T21:05:06+00:00",
     "summary": "The House could take up the bill on Monday."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-    "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-20",
-    "timestamp": "2026-12-20T17:26:34+00:00",
-    "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-    "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-20",
-    "timestamp": "2026-12-20T16:10:00+00:00",
-    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
   },
   {
     "id": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -529,14 +529,5 @@
     "date": "2026-12-08",
     "timestamp": "2026-12-08T17:00:00+00:00",
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\" />Create and edit images in Google Search with Nano Banana 3. Enjoy p"
-  },
-  {
-    "id": "https://huggingface.co/blog/ssh-post-quantum",
-    "title": "Post-quantum SSH on the Hub",
-    "link": "https://huggingface.co/blog/ssh-post-quantum",
-    "source": "Hugging Face",
-    "date": "2026-12-08",
-    "timestamp": "2026-12-08T00:00:00+00:00",
-    "summary": ""
   }
 ]
