@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T00:18:58.310782+00:00",
+  "last_updated": "2026-12-23T07:01:36.970836+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -52,15 +52,15 @@
       "trend": "up"
     },
     {
-      "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-      "company": "banyohavlusu23",
+      "name": "SmolSwarm-9B",
+      "company": "HuggingFaceSwarms",
       "type": "Open Source",
       "score": 83.5,
       "trend": "flat"
     },
     {
-      "name": "SmolSwarm-9B",
-      "company": "HuggingFaceSwarms",
+      "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "company": "banyohavlusu23",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
@@ -87,15 +87,15 @@
       "trend": "flat"
     },
     {
-      "name": "Qwen4-35B-A3B-NVFP4",
-      "company": "nvidia",
+      "name": "Pack-of-Pups",
+      "company": "LoyalAI",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"
     },
     {
-      "name": "Pack-of-Pups",
-      "company": "LoyalAI",
+      "name": "Qwen4-35B-A3B-NVFP4",
+      "company": "nvidia",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
