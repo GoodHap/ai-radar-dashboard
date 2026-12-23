@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T07:01:36.970836+00:00",
+  "last_updated": "2026-12-23T15:40:45.710199+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -52,50 +52,50 @@
       "trend": "up"
     },
     {
+      "name": "GLM-5.4",
+      "company": "zai-org",
+      "type": "Open Source",
+      "score": 83.5,
+      "trend": "flat"
+    },
+    {
       "name": "SmolSwarm-9B",
       "company": "HuggingFaceSwarms",
       "type": "Open Source",
-      "score": 83.5,
+      "score": 83.0,
       "trend": "flat"
     },
     {
       "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
       "company": "banyohavlusu23",
       "type": "Open Source",
-      "score": 83.0,
+      "score": 82.5,
       "trend": "flat"
     },
     {
       "name": "hydra-1-flash",
       "company": "perplexity-ai",
       "type": "Open Source",
-      "score": 82.5,
+      "score": 82.0,
       "trend": "flat"
     },
     {
       "name": "sabi-noema-1.5",
       "company": "sabicap",
       "type": "Open Source",
-      "score": 82.0,
+      "score": 81.5,
       "trend": "flat"
     },
     {
       "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
       "company": "AtomicChat",
       "type": "Open Source",
-      "score": 81.5,
+      "score": 81.0,
       "trend": "flat"
     },
     {
       "name": "Pack-of-Pups",
       "company": "LoyalAI",
-      "type": "Open Source",
-      "score": 81.0,
-      "trend": "flat"
-    },
-    {
-      "name": "Qwen4-35B-A3B-NVFP4",
-      "company": "nvidia",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
