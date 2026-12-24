@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T17:37:46.013965+00:00",
+  "last_updated": "2026-12-24T22:42:42.024739+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -59,8 +59,8 @@
       "trend": "flat"
     },
     {
-      "name": "SmolSwarm-9B",
-      "company": "HuggingFaceSwarms",
+      "name": "Neutrino-2",
+      "company": "FermionResearch",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
@@ -73,8 +73,8 @@
       "trend": "flat"
     },
     {
-      "name": "Neutrino-2",
-      "company": "FermionResearch",
+      "name": "SmolSwarm-9B",
+      "company": "HuggingFaceSwarms",
       "type": "Open Source",
       "score": 82.0,
       "trend": "flat"

@@ -1,5 +1,14 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-24",
+    "timestamp": "2026-12-24T22:32:42+00:00",
+    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+  },
+  {
     "id": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
     "title": "Why tech made us feel insane this year",
     "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
@@ -187,15 +196,6 @@
     "date": "2026-12-21",
     "timestamp": "2026-12-21T17:08:49+00:00",
     "summary": ""
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-    "title": "Earendil releases Pi Roam, an open source agentic operating system",
-    "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-21",
-    "timestamp": "2026-12-21T17:00:00+00:00",
-    "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
   },
   {
     "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
@@ -474,24 +474,6 @@
     "source": "Hugging Face",
     "date": "2026-12-10",
     "timestamp": "2026-12-10T00:00:00+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "title": "Try your Google AI Ultra plan in eligible coding agents",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "source": "Google AI",
-    "date": "2026-12-09",
-    "timestamp": "2026-12-09T22:30:00+00:00",
-    "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O"
-  },
-  {
-    "id": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-    "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-    "source": "Hugging Face",
-    "date": "2026-12-09",
-    "timestamp": "2026-12-09T19:14:53+00:00",
     "summary": ""
   }
 ]
