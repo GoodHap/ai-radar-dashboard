@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T10:03:09.628329+00:00",
+  "last_updated": "2026-12-24T17:37:46.013965+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -73,15 +73,15 @@
       "trend": "flat"
     },
     {
-      "name": "Pack-of-Pups",
-      "company": "LoyalAI",
+      "name": "Neutrino-2",
+      "company": "FermionResearch",
       "type": "Open Source",
       "score": 82.0,
       "trend": "flat"
     },
     {
-      "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "company": "AtomicChat",
+      "name": "Pack-of-Pups",
+      "company": "LoyalAI",
       "type": "Open Source",
       "score": 81.5,
       "trend": "flat"
@@ -94,8 +94,8 @@
       "trend": "flat"
     },
     {
-      "name": "hydra-1-flash",
-      "company": "perplexity-ai",
+      "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "company": "AtomicChat",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
