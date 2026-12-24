@@ -1,12 +1,21 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-23",
+    "timestamp": "2026-12-23T22:19:38+00:00",
+    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+  },
+  {
     "id": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
     "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
     "source": "TechCrunch AI",
     "date": "2026-12-23",
     "timestamp": "2026-12-23T18:51:10+00:00",
-    "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers em"
+    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e"
   },
   {
     "id": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
@@ -196,15 +205,6 @@
     "date": "2026-12-21",
     "timestamp": "2026-12-21T14:34:10+00:00",
     "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-    "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-21",
-    "timestamp": "2026-12-21T01:00:00+00:00",
-    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
   },
   {
     "id": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -502,14 +502,5 @@
     "date": "2026-12-09",
     "timestamp": "2026-12-09T17:00:00+00:00",
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp\" />Google is co-designing Policy Compass, an AI assistant to help"
-  },
-  {
-    "id": "https://huggingface.co/blog/recall-eval",
-    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-    "link": "https://huggingface.co/blog/recall-eval",
-    "source": "Hugging Face",
-    "date": "2026-12-09",
-    "timestamp": "2026-12-09T00:00:00+00:00",
-    "summary": ""
   }
 ]
