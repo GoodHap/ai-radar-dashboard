@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T02:21:59.033678+00:00",
+  "last_updated": "2026-12-24T10:03:09.628329+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -66,36 +66,36 @@
       "trend": "flat"
     },
     {
-      "name": "sabi-noema-1.5",
-      "company": "sabicap",
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "company": "nvidia",
       "type": "Open Source",
       "score": 82.5,
-      "trend": "flat"
-    },
-    {
-      "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-      "company": "banyohavlusu23",
-      "type": "Open Source",
-      "score": 82.0,
-      "trend": "flat"
-    },
-    {
-      "name": "hydra-1-flash",
-      "company": "perplexity-ai",
-      "type": "Open Source",
-      "score": 81.5,
       "trend": "flat"
     },
     {
       "name": "Pack-of-Pups",
       "company": "LoyalAI",
       "type": "Open Source",
-      "score": 81.0,
+      "score": 82.0,
       "trend": "flat"
     },
     {
       "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
       "company": "AtomicChat",
+      "type": "Open Source",
+      "score": 81.5,
+      "trend": "flat"
+    },
+    {
+      "name": "INTELLECT-4",
+      "company": "PrimeIntellect",
+      "type": "Open Source",
+      "score": 81.0,
+      "trend": "flat"
+    },
+    {
+      "name": "hydra-1-flash",
+      "company": "perplexity-ai",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
