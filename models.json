@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T02:58:08.642444+00:00",
+  "last_updated": "2026-12-25T10:15:15.147377+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -52,15 +52,15 @@
       "trend": "up"
     },
     {
-      "name": "Relic-Y2K-20B-Chat",
-      "company": "GeneralReasoning",
+      "name": "Neutrino-2",
+      "company": "FermionResearch",
       "type": "Open Source",
       "score": 83.5,
       "trend": "flat"
     },
     {
-      "name": "Neutrino-2",
-      "company": "FermionResearch",
+      "name": "Relic-Y2K-20B-Chat",
+      "company": "GeneralReasoning",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
@@ -94,8 +94,8 @@
       "trend": "flat"
     },
     {
-      "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "company": "AtomicChat",
+      "name": "daughter-eim1",
+      "company": "Sauers",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
