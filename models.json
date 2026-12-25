@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T10:15:15.147377+00:00",
+  "last_updated": "2026-12-25T17:35:54.632624+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -45,57 +45,57 @@
       "trend": "up"
     },
     {
-      "name": "loyal-6gb",
-      "company": "LoyalAI",
+      "name": "Neutrino-2",
+      "company": "FermionResearch",
       "type": "Open Source",
       "score": 84.0,
       "trend": "up"
     },
     {
-      "name": "Neutrino-2",
-      "company": "FermionResearch",
+      "name": "loyal-6gb",
+      "company": "LoyalAI",
       "type": "Open Source",
       "score": 83.5,
-      "trend": "flat"
-    },
-    {
-      "name": "Relic-Y2K-20B-Chat",
-      "company": "GeneralReasoning",
-      "type": "Open Source",
-      "score": 83.0,
       "trend": "flat"
     },
     {
       "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
       "company": "nvidia",
       "type": "Open Source",
-      "score": 82.5,
+      "score": 83.0,
       "trend": "flat"
     },
     {
-      "name": "SmolSwarm-9B",
-      "company": "HuggingFaceSwarms",
+      "name": "Relic-Y2K-20B-Chat",
+      "company": "GeneralReasoning",
       "type": "Open Source",
-      "score": 82.0,
+      "score": 82.5,
       "trend": "flat"
     },
     {
       "name": "Pack-of-Pups",
       "company": "LoyalAI",
       "type": "Open Source",
-      "score": 81.5,
+      "score": 82.0,
       "trend": "flat"
     },
     {
       "name": "INTELLECT-4",
       "company": "PrimeIntellect",
       "type": "Open Source",
-      "score": 81.0,
+      "score": 81.5,
       "trend": "flat"
     },
     {
       "name": "daughter-eim1",
       "company": "Sauers",
+      "type": "Open Source",
+      "score": 81.0,
+      "trend": "flat"
+    },
+    {
+      "name": "Meta-Llama-3-8B-Instruct",
+      "company": "meta-llama",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
