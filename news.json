@@ -448,32 +448,5 @@
     "date": "2026-12-10",
     "timestamp": "2026-12-10T09:18:08+00:00",
     "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/phonon-15-languages",
-    "title": "Phonon TTS now speaks 15 languages",
-    "link": "https://huggingface.co/blog/phonon-15-languages",
-    "source": "Hugging Face",
-    "date": "2026-12-10",
-    "timestamp": "2026-12-10T00:00:00+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/color-speech",
-    "title": "Accelerating Color’s beta development with open models",
-    "link": "https://huggingface.co/blog/color-speech",
-    "source": "Hugging Face",
-    "date": "2026-12-10",
-    "timestamp": "2026-12-10T00:00:00+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/evaleval-eu-ai-office",
-    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-    "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
-    "source": "Hugging Face",
-    "date": "2026-12-10",
-    "timestamp": "2026-12-10T00:00:00+00:00",
-    "summary": ""
   }
 ]
