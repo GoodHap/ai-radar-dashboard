@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T16:11:58.166055+00:00",
+  "last_updated": "2026-12-26T20:44:25.861633+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -80,22 +80,22 @@
       "trend": "flat"
     },
     {
-      "name": "Relic-Y2K-20B-Chat",
-      "company": "GeneralReasoning",
+      "name": "Meta-Llama-3-8B-Instruct",
+      "company": "meta-llama",
       "type": "Open Source",
       "score": 81.5,
       "trend": "flat"
     },
     {
-      "name": "Meta-Llama-3-8B-Instruct",
-      "company": "meta-llama",
+      "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "company": "AtomicChat",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"
     },
     {
-      "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "company": "AtomicChat",
+      "name": "Loyal-Puli-30B",
+      "company": "LoyalAI",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
