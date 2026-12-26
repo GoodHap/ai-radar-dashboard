@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T22:42:42.211231+00:00",
+  "last_updated": "2026-12-26T02:52:14.441909+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -31,15 +31,15 @@
       "trend": "up"
     },
     {
-      "name": "Nemotron-Labs-Cascade-3-30B-A3B",
-      "company": "nvidia",
+      "name": "GLM-5.4",
+      "company": "zai-org",
       "type": "Open Source",
       "score": 85.0,
       "trend": "up"
     },
     {
-      "name": "GLM-5.4",
-      "company": "zai-org",
+      "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+      "company": "nvidia",
       "type": "Open Source",
       "score": 84.5,
       "trend": "up"
@@ -66,29 +66,29 @@
       "trend": "flat"
     },
     {
-      "name": "Relic-Y2K-20B-Chat",
-      "company": "GeneralReasoning",
+      "name": "Pack-of-Pups",
+      "company": "LoyalAI",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
     },
     {
-      "name": "Pack-of-Pups",
-      "company": "LoyalAI",
+      "name": "Relic-Y2K-20B-Chat",
+      "company": "GeneralReasoning",
       "type": "Open Source",
       "score": 82.0,
       "trend": "flat"
     },
     {
-      "name": "INTELLECT-4",
-      "company": "PrimeIntellect",
+      "name": "daughter-eim1",
+      "company": "Sauers",
       "type": "Open Source",
       "score": 81.5,
       "trend": "flat"
     },
     {
-      "name": "daughter-eim1",
-      "company": "Sauers",
+      "name": "INTELLECT-4",
+      "company": "PrimeIntellect",
       "type": "Open Source",
       "score": 81.0,
       "trend": "flat"

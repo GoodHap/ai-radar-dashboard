@@ -1,5 +1,14 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-25",
+    "timestamp": "2026-12-25T23:25:29+00:00",
+    "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i"
+  },
+  {
     "id": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
     "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -178,15 +187,6 @@
     "date": "2026-12-21",
     "timestamp": "2026-12-21T18:05:35+00:00",
     "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-    "title": "Proton takes on Google Translate with a privacy-focused translation service",
-    "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-21",
-    "timestamp": "2026-12-21T17:42:29+00:00",
-    "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
   },
   {
     "id": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -384,24 +384,6 @@
     "source": "Hugging Face",
     "date": "2026-12-15",
     "timestamp": "2026-12-15T00:00:00+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/training-swarms-part-2",
-    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-    "link": "https://huggingface.co/blog/training-swarms-part-2",
-    "source": "Hugging Face",
-    "date": "2026-12-11",
-    "timestamp": "2026-12-11T00:00:00+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/hf-s3ream",
-    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-    "link": "https://huggingface.co/blog/hf-s3ream",
-    "source": "Hugging Face",
-    "date": "2026-12-11",
-    "timestamp": "2026-12-11T00:00:00+00:00",
     "summary": ""
   }
 ]
