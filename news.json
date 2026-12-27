@@ -1,5 +1,14 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-26",
+    "timestamp": "2026-12-26T21:30:32+00:00",
+    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e"
+  },
+  {
     "id": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
     "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
@@ -169,15 +178,6 @@
     "date": "2026-12-21",
     "timestamp": "2026-12-21T19:30:00+00:00",
     "summary": "Pricing will remain the same for both models."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-    "title": "Another AI employee leaves Google over frontier pacing concerns",
-    "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-21",
-    "timestamp": "2026-12-21T18:13:37+00:00",
-    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mecha"
   },
   {
     "id": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",

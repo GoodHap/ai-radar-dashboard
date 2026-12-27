@@ -1,4 +1,12 @@
 {
   "global_market_size": "$412B",
-  "funding_events": []
+  "funding_events": [
+    {
+      "date": "2026-12-26",
+      "company": "North",
+      "amount": "$6.3 BILLION",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    }
+  ]
 }
