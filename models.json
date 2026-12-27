@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T19:34:35.469318+00:00",
+  "last_updated": "2026-12-27T23:39:42.780079+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -38,15 +38,15 @@
       "trend": "up"
     },
     {
-      "name": "Nemotron-Labs-Cascade-3-30B-A3B",
-      "company": "nvidia",
+      "name": "Neutrino-2",
+      "company": "FermionResearch",
       "type": "Open Source",
       "score": 84.5,
       "trend": "up"
     },
     {
-      "name": "Neutrino-2",
-      "company": "FermionResearch",
+      "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+      "company": "nvidia",
       "type": "Open Source",
       "score": 84.0,
       "trend": "up"
