@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T17:04:56.603657+00:00",
+  "last_updated": "2026-12-29T23:23:58.766618+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -66,15 +66,15 @@
       "trend": "flat"
     },
     {
-      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
-      "company": "nvidia",
+      "name": "daughter-eim1",
+      "company": "Sauers",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
     },
     {
-      "name": "daughter-eim1",
-      "company": "Sauers",
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "company": "nvidia",
       "type": "Open Source",
       "score": 82.0,
       "trend": "flat"
