@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T16:13:37.072875+00:00",
+  "last_updated": "2026-12-29T00:55:34.890124+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -45,14 +45,14 @@
       "trend": "up"
     },
     {
-      "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
       "company": "nvidia",
       "type": "Open Source",
       "score": 84.0,
       "trend": "up"
     },
     {
-      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "name": "Nemotron-Labs-Cascade-3-30B-A3B",
       "company": "nvidia",
       "type": "Open Source",
       "score": 83.5,
