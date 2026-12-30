@@ -1,5 +1,14 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-30",
+    "timestamp": "2026-12-30T15:27:00+00:00",
+    "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+  },
+  {
     "id": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
     "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
@@ -198,15 +207,6 @@
     "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e"
   },
   {
-    "id": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-    "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-23",
-    "timestamp": "2026-12-23T18:12:10+00:00",
-    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
-  },
-  {
     "id": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
     "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
     "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -340,50 +340,5 @@
     "date": "2026-12-16",
     "timestamp": "2026-12-16T00:00:00+00:00",
     "summary": ""
-  },
-  {
-    "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-    "title": "A more helpful creative agent in Google Flow",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-    "source": "Google AI",
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T18:00:00+00:00",
-    "summary": "a video showing the flow launch film"
-  },
-  {
-    "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-    "source": "Google AI",
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T17:30:00+00:00",
-    "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedest"
-  },
-  {
-    "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-    "source": "Hugging Face",
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T15:47:52+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/ibm-research/rad-tfm",
-    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-    "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-    "source": "Hugging Face",
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T15:13:08+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-    "title": "How scientists really use AI, according to new data",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-    "source": "Google AI",
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T15:00:00+00:00",
-    "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”"
   }
 ]

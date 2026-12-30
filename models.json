@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T14:01:24.856021+00:00",
+  "last_updated": "2026-12-30T21:11:25.150164+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -31,15 +31,15 @@
       "trend": "up"
     },
     {
-      "name": "GLM-5.4",
-      "company": "zai-org",
+      "name": "Neutrino-2",
+      "company": "FermionResearch",
       "type": "Open Source",
       "score": 85.0,
       "trend": "up"
     },
     {
-      "name": "Neutrino-2",
-      "company": "FermionResearch",
+      "name": "GLM-5.4",
+      "company": "zai-org",
       "type": "Open Source",
       "score": 84.5,
       "trend": "up"
@@ -94,8 +94,8 @@
       "trend": "flat"
     },
     {
-      "name": "GLM-5.4-Uncensored-GSQ-RCO-GGUF",
-      "company": "AtomicChat",
+      "name": "Loyal-Puli-1.5-30B",
+      "company": "LoyalAI",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
