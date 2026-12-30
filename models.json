@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T05:57:03.266368+00:00",
+  "last_updated": "2026-12-30T14:01:24.856021+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -59,29 +59,29 @@
       "trend": "flat"
     },
     {
-      "name": "loyal-6gb",
-      "company": "LoyalAI",
+      "name": "daughter-eim1",
+      "company": "Sauers",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
     },
     {
-      "name": "daughter-eim1",
-      "company": "Sauers",
+      "name": "loyal-6gb",
+      "company": "LoyalAI",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
     },
     {
-      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
-      "company": "nvidia",
+      "name": "Meta-Llama-3-8B-Instruct",
+      "company": "meta-llama",
       "type": "Open Source",
       "score": 82.0,
       "trend": "flat"
     },
     {
-      "name": "Meta-Llama-3-8B-Instruct",
-      "company": "meta-llama",
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "company": "nvidia",
       "type": "Open Source",
       "score": 81.5,
       "trend": "flat"
@@ -94,8 +94,8 @@
       "trend": "flat"
     },
     {
-      "name": "Loyal-Puli-1.5-30B",
-      "company": "LoyalAI",
+      "name": "GLM-5.4-Uncensored-GSQ-RCO-GGUF",
+      "company": "AtomicChat",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"
