@@ -1,5 +1,23 @@
 [
   {
+    "id": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-30",
+    "timestamp": "2026-12-30T00:02:26+00:00",
+    "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+  },
+  {
+    "id": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-29",
+    "timestamp": "2026-12-29T23:23:56+00:00",
+    "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+  },
+  {
     "id": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
     "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
     "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
@@ -189,24 +207,6 @@
     "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
   },
   {
-    "id": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-    "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-23",
-    "timestamp": "2026-12-23T16:43:29+00:00",
-    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
-  },
-  {
-    "id": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-    "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-22",
-    "timestamp": "2026-12-22T21:13:30+00:00",
-    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
-  },
-  {
     "id": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
     "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
     "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -394,23 +394,5 @@
     "date": "2026-12-15",
     "timestamp": "2026-12-15T14:00:00+00:00",
     "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G"
-  },
-  {
-    "id": "https://huggingface.co/blog/diffusersjs",
-    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-    "link": "https://huggingface.co/blog/diffusersjs",
-    "source": "Hugging Face",
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T00:00:00+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/phonon-small",
-    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-    "link": "https://huggingface.co/blog/phonon-small",
-    "source": "Hugging Face",
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T00:00:00+00:00",
-    "summary": ""
   }
 ]
