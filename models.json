@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T10:30:11.862089+00:00",
+  "last_updated": "2026-12-31T18:34:37.013589+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -66,36 +66,36 @@
       "trend": "flat"
     },
     {
-      "name": "daughter-eim1",
-      "company": "Sauers",
+      "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "company": "AtomicChat",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
     },
     {
-      "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "company": "AtomicChat",
+      "name": "Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF",
+      "company": "Kujirachan",
       "type": "Open Source",
       "score": 82.0,
+      "trend": "flat"
+    },
+    {
+      "name": "daughter-eim1",
+      "company": "Sauers",
+      "type": "Open Source",
+      "score": 81.5,
       "trend": "flat"
     },
     {
       "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
       "company": "nvidia",
       "type": "Open Source",
-      "score": 81.5,
+      "score": 81.0,
       "trend": "flat"
     },
     {
       "name": "Loyal-Puli-1.5-30B",
       "company": "LoyalAI",
-      "type": "Open Source",
-      "score": 81.0,
-      "trend": "flat"
-    },
-    {
-      "name": "Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF",
-      "company": "Kujirachan",
       "type": "Open Source",
       "score": 80.5,
       "trend": "flat"

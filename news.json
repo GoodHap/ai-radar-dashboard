@@ -313,23 +313,5 @@
     "date": "2026-12-17",
     "timestamp": "2026-12-17T00:00:00+00:00",
     "summary": ""
-  },
-  {
-    "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "title": "Advancing frontier cyber defense with Gemini Titanium",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "source": "Google AI",
-    "date": "2026-12-16",
-    "timestamp": "2026-12-16T16:00:00+00:00",
-    "summary": "Gemini Titanium logo on a metallic blue background"
-  },
-  {
-    "id": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-    "title": "Hugging Face Memo Series",
-    "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-    "source": "Hugging Face",
-    "date": "2026-12-16",
-    "timestamp": "2026-12-16T12:20:44+00:00",
-    "summary": ""
   }
 ]
