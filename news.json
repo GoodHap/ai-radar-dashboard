@@ -1,5 +1,14 @@
 [
   {
+    "id": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "title": "How to regain control of your feed if you’re sticking with social media",
+    "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "source": "TechCrunch AI",
+    "date": "2027-01-01",
+    "timestamp": "2027-01-01T18:00:00+00:00",
+    "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you"
+  },
+  {
     "id": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
     "title": "AI is coming up with math that even experts find strange",
     "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
@@ -18,6 +27,15 @@
     "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
   },
   {
+    "id": "https://huggingface.co/blog/agentic-resource-discovery",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "link": "https://huggingface.co/blog/agentic-resource-discovery",
+    "source": "Hugging Face",
+    "date": "2026-12-31",
+    "timestamp": "2026-12-31T00:00:00+00:00",
+    "summary": ""
+  },
+  {
     "id": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
     "title": "How to get the AI pop-ups in your Google Docs to go away",
     "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
@@ -34,15 +52,6 @@
     "date": "2026-12-30",
     "timestamp": "2026-12-30T00:02:26+00:00",
     "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
-  },
-  {
-    "id": "https://huggingface.co/blog/agentic-resource-discovery",
-    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-    "link": "https://huggingface.co/blog/agentic-resource-discovery",
-    "source": "Hugging Face",
-    "date": "2026-12-30",
-    "timestamp": "2026-12-30T00:00:00+00:00",
-    "summary": ""
   },
   {
     "id": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
@@ -207,15 +216,6 @@
     "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
   },
   {
-    "id": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-    "title": "Popular to-do app Things now works with ChatGPT and Claude",
-    "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-24",
-    "timestamp": "2026-12-24T15:00:00+00:00",
-    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
-  },
-  {
     "id": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
     "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
     "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -258,24 +258,6 @@
     "source": "Hugging Face",
     "date": "2026-12-18",
     "timestamp": "2026-12-18T00:00:00+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/allenai/molmo3-vllm",
-    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-    "source": "Hugging Face",
-    "date": "2026-12-17",
-    "timestamp": "2026-12-17T19:24:18+00:00",
-    "summary": ""
-  },
-  {
-    "id": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-    "source": "Hugging Face",
-    "date": "2026-12-17",
-    "timestamp": "2026-12-17T17:52:43+00:00",
     "summary": ""
   }
 ]
