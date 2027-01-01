@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T08:00:30.290477+00:00",
+  "last_updated": "2027-01-01T17:15:21.874704+00:00",
   "total_tracked": 134,
   "leaderboard": [
     {
@@ -59,15 +59,15 @@
       "trend": "flat"
     },
     {
-      "name": "loyal-6gb",
-      "company": "LoyalAI",
+      "name": "Meta-Llama-3-8B-Instruct",
+      "company": "meta-llama",
       "type": "Open Source",
       "score": 83.0,
       "trend": "flat"
     },
     {
-      "name": "Meta-Llama-3-8B-Instruct",
-      "company": "meta-llama",
+      "name": "loyal-6gb",
+      "company": "LoyalAI",
       "type": "Open Source",
       "score": 82.5,
       "trend": "flat"
