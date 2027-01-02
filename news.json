@@ -250,14 +250,5 @@
     "date": "2026-12-18",
     "timestamp": "2026-12-18T16:00:00+00:00",
     "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
-  },
-  {
-    "id": "https://huggingface.co/blog/qwen4-harness-adapters",
-    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-    "source": "Hugging Face",
-    "date": "2026-12-18",
-    "timestamp": "2026-12-18T00:00:00+00:00",
-    "summary": ""
   }
 ]
